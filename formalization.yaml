@@ -1,0 +1,338 @@
+version: "v0.4"
+project:
+  name: "Second descent for random nodes needs dimension 3"
+  description: "Lean 4 proofs for minimum-norm trigonometric interpolation at n i.i.d. uniform nodes on the d-dimensional torus (d ≥ 1), with the p integer frequencies in R Ω (Ω compact, convex, origin-symmetric, nonempty interior) as R → ∞ and p/n → γ > 1. Let V be the variance factor of independent mean-zero unit-variance real noise independent of the nodes. In probability: for d ≥ 3, V tends to a finite Poisson constant strictly decreasing in γ with limit 0 as γ → ∞; for d = 2, V/log n tends to a positive constant; for d = 1, log V/log n tends to an exponent above 1 depending only on γ via an integral equation. For every real trigonometric polynomial, σ > 0, and such noise, conditional risk is bounded in probability at every γ > 1 iff d ≥ 3. For d ∈ {1, 2} and R > 0, V has infinite mean for 2 ≤ n ≤ p. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/second-descent-random-nodes-needs-dimension-3"
+  authors: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Tyler B. Hughes"]
+classification:
+  arxiv: ["math.PR", "stat.ML", "cs.LG", "math.CA"]
+  msc2020: ["60B20", "42A15", "62G08", "60G55"]
+sources:
+  - title: "Second descent for random nodes needs dimension 3"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25860477"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25860477"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The written theorem with its proof. All parts of it, (a) to (d), and the statement on infinite means are formalized. Companion page: https://mathdiscoveries.org/results/second-descent-random-nodes-needs-dimension-3."
+  - title: "Non-asymptotic Analysis of Expected Reconstruction Risk for Trigonometric Polynomial Models"
+    authors:
+      - "Hang Xu"
+      - "Yi Shen"
+    id: "https://arxiv.org/abs/2609.29286"
+    type: paper
+    location: "Theorems 1 and 6 and Proposition 2"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Theorem 6 proves, on the circle with consecutive frequencies and independent uniform nodes, that the inverse square of the smallest nonzero singular value has infinite mean. For 2 ≤ n ≤ p this gives the infinite mean of V in dimension one. The compared theorem part_e_nonsingular_and_infinite_mean proves it for every admissible body in dimensions one and two. The Lean proof uses the distance of one fixed pair of nodes, where theirs uses the smallest gap. The paper also proves that the matrix has full rank almost surely for independent nodes with a density, which contains the one-dimensional case of the nonsingularity in the same compared theorem. The proof of its Theorem 1 computes the mean error of the smallest-norm fit given the nodes, for Gaussian noise and random coefficients x with E[x x*] = I. For n ≤ p and Φ Φ* nonsingular the noise part there is the variance of one noise value times V. This is the term σ² V of part_d_risk_dichotomy in dimension one with consecutive frequencies. There the polynomial is fixed and the noise need not be Gaussian, and Lean proves the formula separately."
+  - title: "Asymptotic Behavior of the Maximum and Minimum Singular Value of Random Vandermonde Matrices"
+    authors:
+      - "Gabriel H. Tucci"
+      - "Philip A. Whiting"
+    id: "https://arxiv.org/abs/1202.3184"
+    type: paper
+    location: "Theorem 3"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "For square random Vandermonde matrices of order N ≥ 2, Theorem 3 proves that the matrix is almost surely invertible and that the mean normalized trace of its inverse Gram matrix is infinite. For odd N = p ≥ 3 this is the one-dimensional case n = p of part_e_nonsingular_and_infinite_mean, where p is always odd because Ω = -Ω. The Lean proof does not use their formula for the inverse matrix. Their Theorem 7 on the smallest eigenvalue also concerns square matrices, while part (a) here has p/n → γ > 1."
+  - title: "Asymptotic results on generalized Vandermonde matrices and their extreme eigenvalues"
+    authors:
+      - "Gabriel H. Tucci"
+      - "Philip A. Whiting"
+    id: "https://doi.org/10.1109/Allerton.2011.6120389"
+    type: paper
+    location: "https://doi.org/10.1109/Allerton.2011.6120389"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Bounds the smallest eigenvalue of the square matrix from above by exp(−√N W) up to constants, with a positive random variable W, and gives further results for the inverse Gram matrix. By entry C20 of sources/litsearch.md its results on negative moments of the square matrix cover the infinite mean of V for n = p in dimension one. That is the case d = 1, n = p ≥ 3 of part_e_nonsingular_and_infinite_mean, where p is always odd because Ω = -Ω. The Lean proof uses the distance of one fixed pair of nodes. The same authors also prove the square case in arXiv:1202.3184. The limits here have p/n → γ > 1, which the square case does not cover. For this note only the abstract could be opened, and it does not state the infinite mean, so no theorem number is given."
+  - title: "Behavior of the minimum singular value of a random Vandermonde matrix"
+    authors:
+      - "Gabriel H. Tucci"
+      - "Philip A. Whiting"
+    id: "https://doi.org/10.1109/ISIT.2012.6283953"
+    type: paper
+    location: "https://doi.org/10.1109/ISIT.2012.6283953"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bounds the smallest singular value of the square N × N matrix by N exp(−C√N) with high probability. Compared from its abstract only."
+  - title: "Eigenvalue Results for Large Scale Random Vandermonde Matrices with Unit Complex Entries"
+    authors:
+      - "Gabriel H. Tucci"
+      - "Philip A. Whiting"
+    id: "https://arxiv.org/abs/1010.0624"
+    type: paper
+    location: "https://arxiv.org/abs/1010.0624"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies the limiting eigenvalue distribution and the maximum eigenvalue of random Vandermonde matrices."
+  - title: "Surprises in High-Dimensional Ridgeless Least Squares Interpolation"
+    authors:
+      - "Trevor Hastie"
+      - "Andrea Montanari"
+      - "Saharon Rosset"
+      - "Ryan J. Tibshirani"
+    id: "https://arxiv.org/abs/1903.08560"
+    type: paper
+    location: "Section 2 (Lemma 1) and Theorem 1"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Section 2 defines the interpolator of smallest ℓ² norm and, in Lemma 1, recalls the standard split of its risk given the features into a bias and a variance term. The deterministic clause of part_d_risk_dichotomy adapts this finite-sample calculation to the waves on the torus with frequencies in R Ω. For R > 0, a real trigonometric polynomial f with all its frequencies in R Ω, and nodes with Φ Φ* nonsingular, the coefficients Φ*(Φ Φ*)⁻¹ y interpolate the data y with the smallest norm, and, for independent real noise variables of mean zero and variance σ² > 0, the risk given the nodes is B + σ² V with 0 ≤ B ≤ ∫ f². A separate benchmark is Theorem 1 on other features. It gives the limit σ²/(γ − 1) of the variance when p/n → γ > 1, for features with iid entries of mean zero, variance one and a finite moment of order above four, and for independent noise of variance σ². In part_c_dim3_finite_limit the same expression, without σ², is a lower bound for the limit v(Ω, γ)."
+  - title: "Learning Trigonometric Polynomials from Random Samples and Exponential Inequalities for Eigenvalues of Random Matrices"
+    authors:
+      - "Karlheinz Gröchenig"
+      - "Benedikt M. Pötscher"
+      - "Holger Rauhut"
+    id: "https://arxiv.org/abs/math/0701781"
+    type: paper
+    location: "Section 2 and Theorem 4.1"
+    relationship: other
+    author_endorsement: not-contacted
+    note: "Source of a quotation, and a conditioning result for the opposite regime. Section 2 quotes from Bass and Gröchenig, Random sampling of multivariate trigonometric polynomials, that for n ≥ D independent nodes with a common density the D × D Gram matrix is invertible almost surely. Their theorem has its own entry. The paper's own Theorem 4.1 shows, for every fixed set of D frequencies, that the normalized Gram matrix is well conditioned with high probability if the number of independent uniform nodes is at least a large enough constant times D log D. There the nodes outnumber the frequencies. Here p/n → γ > 1, and no compared theorem proves or uses Theorem 4.1."
+  - title: "Random Sampling of Multivariate Trigonometric Polynomials"
+    authors:
+      - "Richard F. Bass"
+      - "Karlheinz Gröchenig"
+    id: "https://doi.org/10.1137/S0036141003432316"
+    type: paper
+    location: "https://doi.org/10.1137/S0036141003432316"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "As quoted in Gröchenig, Pötscher and Rauhut, Section 2 (arXiv:math/0701781), this paper proves that for D frequencies and n ≥ D independent nodes with a common density the D × D Gram matrix is invertible almost surely. Applied to uniform nodes and the frequencies in R Ω with n = D = p, this contains the case n = p of the nonsingularity in part_e_nonsingular_and_infinite_mean, in every dimension d ≥ 1. Lean proves that case independently, by induction on the number of nodes. The original was not read, because no open copy was found, so its statement is taken from that quotation and no theorem number is given."
+  - title: "On the Universality of the Double Descent Peak in Ridgeless Regression"
+    authors:
+      - "David Holzmüller"
+    id: "https://arxiv.org/abs/2010.01851"
+    type: paper
+    location: "https://arxiv.org/abs/2010.01851"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Theorem 3 gives, for p ≥ n and under its moment and rank assumptions, the lower bound n/(p + 1 − n) for the mean of the variance factor. The bound 1/(γ − 1) ≤ v(Ω, γ) in part_c_dim3_finite_limit has the same form but concerns the limit in probability in dimension at least three, which a bound on means does not give. For noise of constant variance σ², Theorem 3 also writes the mean noise error as σ² times the mean of a trace. For n ≤ p and orthonormal real sines and cosines with frequencies in R Ω this trace is almost surely V. part_d_risk_dichotomy proves that the noise part of the risk given the nodes is σ² V, for R > 0, a real trigonometric polynomial with all frequencies in R Ω and a nonsingular Gram matrix. The paper also characterizes the full rank condition for analytic feature maps of inputs with a density. Applied to the real sines and cosines with frequencies in R Ω, this contains the almost sure nonsingularity in part_e_nonsingular_and_infinite_mean. Lean proves it by expanding a determinant along one row and by induction on the number of nodes."
+  - title: "Overparameterization and generalization error: weighted trigonometric interpolation"
+    authors:
+      - "Yuege Xie"
+      - "Hung-Hsu Chou"
+      - "Holger Rauhut"
+      - "Rachel Ward"
+    id: "https://arxiv.org/abs/2006.08495"
+    type: paper
+    location: "https://arxiv.org/abs/2006.08495"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Analyzes weighted trigonometric interpolation at equispaced nodes, where the errors come from deterministic aliasing."
+  - title: "Double Descent for Random Fourier Series Models"
+    authors:
+      - "Hang Xu"
+      - "Yi Shen"
+      - "Yuzhong Zhao"
+    id: "https://arxiv.org/abs/2609.30338"
+    type: paper
+    location: "https://arxiv.org/abs/2609.30338"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies double descent for a finite discrete Fourier matrix whose rows and columns are both selected at random."
+  - title: "Two models of double descent for weak features"
+    authors:
+      - "Mikhail Belkin"
+      - "Daniel Hsu"
+      - "Ji Xu"
+    id: "https://arxiv.org/abs/1903.07571"
+    type: paper
+    location: "https://arxiv.org/abs/1903.07571"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Its Fourier model selects random rows and random columns of a discrete Fourier matrix, a different design from continuous nodes with a fixed frequency body."
+  - title: "Generalization error of minimum weighted norm and kernel interpolation"
+    authors:
+      - "Weilin Li"
+    id: "https://arxiv.org/abs/2008.03365"
+    type: paper
+    location: "https://arxiv.org/abs/2008.03365"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies minimum weighted norm interpolation of data on a fixed set of nodes as the approximation space grows."
+  - title: "On the Inconsistency of Kernel Ridgeless Regression in Fixed Dimensions"
+    authors:
+      - "Daniel Beaglehole"
+      - "Mikhail Belkin"
+      - "Parthe Pandit"
+    id: "https://arxiv.org/abs/2205.13525"
+    type: paper
+    location: "https://arxiv.org/abs/2205.13525"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Proves inconsistency of interpolation with translation-invariant kernels on evenly spaced grids in fixed dimension, under the assumptions of its theorems on the kernel, the bandwidth and the target."
+  - title: "Minimum Sobolev norm interpolation with trigonometric polynomials on the torus"
+    authors:
+      - "S. Chandrasekaran"
+      - "K. R. Jayaraman"
+      - "H. N. Mhaskar"
+    id: "https://doi.org/10.1016/j.jcp.2013.03.041"
+    type: paper
+    location: "https://doi.org/10.1016/j.jcp.2013.03.041"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Deterministic interpolation of smooth function values by trigonometric polynomials of smallest Sobolev norm."
+  - title: "Multiscale estimates for the condition number of non-harmonic Fourier matrices"
+    authors:
+      - "Weilin Li"
+    id: "https://arxiv.org/abs/2308.00617"
+    type: paper
+    location: "https://arxiv.org/abs/2308.00617"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Deterministic bounds for the smallest singular value of Fourier matrices in terms of the positions of the nodes."
+  - title: "Nonharmonic multivariate Fourier transforms and matrices: condition numbers and hyperplane geometry"
+    authors:
+      - "Weilin Li"
+    id: "https://arxiv.org/abs/2407.10313"
+    type: paper
+    location: "https://arxiv.org/abs/2407.10313"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Deterministic bounds for multivariate Fourier matrices under separation or hyperplane conditions on the nodes."
+  - title: "On the smallest singular value of multivariate Vandermonde matrices with clustered nodes"
+    authors:
+      - "Stefan Kunis"
+      - "Dominik Nagel"
+    id: "https://arxiv.org/abs/1907.07119"
+    type: paper
+    location: "https://arxiv.org/abs/1907.07119"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Lower bounds for the smallest singular value when the nodes form separated clusters."
+  - title: "On the condition number of Vandermonde matrices with pairs of nearly-colliding nodes"
+    authors:
+      - "Stefan Kunis"
+      - "Dominik Nagel"
+    id: "https://arxiv.org/abs/1812.08645"
+    type: paper
+    location: "https://arxiv.org/abs/1812.08645"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Condition numbers for nodes that form well separated pairs."
+  - title: "The spectral properties of Vandermonde matrices with clustered nodes"
+    authors:
+      - "Dmitry Batenkov"
+      - "Benedikt Diederichs"
+      - "Gil Goldman"
+      - "Yosef Yomdin"
+    id: "https://arxiv.org/abs/1909.01927"
+    type: paper
+    location: "https://arxiv.org/abs/1909.01927"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Compares the singular values of a clustered Vandermonde matrix with those of its cluster blocks."
+  - title: "Asymptotic Behaviour of Random Vandermonde Matrices with Entries on the Unit Circle"
+    authors:
+      - "Øyvind Ryan"
+      - "Merouane Debbah"
+    id: "https://arxiv.org/abs/0802.3570"
+    type: paper
+    location: "https://arxiv.org/abs/0802.3570"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Computes limits of moments of random Vandermonde matrices. Convergence of nonnegative moments does not control the inverse trace V."
+  - title: "Random Vandermonde Matrices-Part II: Applications"
+    authors:
+      - "Øyvind Ryan"
+      - "Merouane Debbah"
+    id: "https://arxiv.org/abs/0802.3572"
+    type: paper
+    location: "https://arxiv.org/abs/0802.3572"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Applies the moment results to linear filters and sampling. Version 1 has the text, which was later merged into arXiv:0802.3570."
+  - title: "Asymptotic *-moments of some random Vandermonde matrices"
+    authors:
+      - "March Boedihardjo"
+      - "Ken Dykema"
+    id: "https://arxiv.org/abs/1602.02815"
+    type: paper
+    location: "https://arxiv.org/abs/1602.02815"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Determines limits of *-moments of square random Vandermonde matrices."
+  - title: "Reconstruction of Multidimensional Signals from Irregular Noisy Samples"
+    authors:
+      - "Alessandro Nordio"
+      - "Carla-Fabiana Chiasserini"
+      - "Emanuele Viterbo"
+    id: "https://arxiv.org/abs/0804.3255"
+    type: paper
+    location: "https://arxiv.org/abs/0804.3255"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies the error of regularized linear reconstruction from random samples of multidimensional signals."
+  - title: "Asymptotics of Multifold Vandermonde Matrices With Random Entries"
+    authors:
+      - "Alessandro Nordio"
+      - "Giuseppa Alfano"
+      - "Carla-Fabiana Chiasserini"
+      - "Antonia M. Tulino"
+    id: "https://doi.org/10.1109/TSP.2011.2113177"
+    type: paper
+    location: "https://doi.org/10.1109/TSP.2011.2113177"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies limiting eigenvalue distributions of multifold Vandermonde matrices and applies them to regularized linear reconstruction."
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "RandomNodeTrigonometricInterpolationHasSecond"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "RandomNodeTrigonometricInterpolationHasSecond/Verify.lean"
+  sanity_file: "RandomNodeTrigonometricInterpolationHasSecond/Sanity.lean"
+verification:
+  status: "verified"
+  compared_theorems: 8
+  exact_claims: 8
+  total_claims: 8
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+related_formalizations: []
+status:
+  scope: "The library proves all 8 compared statements. None of them has a cited theorem as a hypothesis."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean elaboration, kernel checking and axiom queries"
+      prompting_notes: "State the written theorem in Lean, then prove every compared statement."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The Lean 4 kernel checked the library during lake build, and Verify.lean reported the axioms of the listed declarations. Challenge.lean contains placeholders. The axiom list and proof counts apply to the implementation library. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: "The nodes form a point of the product of n tori with its Haar probability measure. The Poisson process is an explicit random set built from independent counts and uniform points in unit cubes, and pppMeasure_is_homogeneous_ppp proves that it is the homogeneous process. An inverse of zero is infinite in the constants for d = 2 and d ≥ 3. sources/lean-proof.md lists where the Lean proof departs from the written one."
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: "RandomNodeTrigonometricInterpolationHasSecond"
+  theorems:
+    - name: "noise_part_law"
+      informal: "The law of V in every dimension: a limit in probability that is strictly decreasing, positive and tends to 0 for d ≥ 3, a positive limit of V/log n for d = 2, and for d = 1 the exponent 2/θ − 1 with the unique root θ of the integral equation."
+    - name: "part_a_dim1_exponent_and_eigenvalue"
+      informal: "Dimension one: the root θ(γ), the exponent τ(γ) with its continuity, monotonicity and behavior at both ends, the limits of log V/log n and of log λ/log n for the smallest eigenvalue λ of the Gram matrix, and V/n → ∞, all in probability."
+    - name: "part_b_dim2_log_law"
+      informal: "Dimension two: the second moment matrix, the quadratic form of the limiting gradient problem, the limit c(Ω, γ) of V/log n in probability, its finiteness, lower bound, strict monotonicity and behavior for large γ."
+    - name: "part_c_dim3_finite_limit"
+      informal: "Dimension at least three: the limit v(Ω, γ) of V in probability, its finiteness, the bound 1/(γ − 1) ≤ v, strict monotonicity, v → ∞ as γ → 1+ and γ v → 1 as γ → ∞."
+    - name: "part_d_risk_dichotomy"
+      informal: "The minimum-norm interpolant, the decomposition of the conditional risk into bias and noise part, its divergence in probability for d = 1, 2, its window for d ≥ 3, and boundedness in probability at every γ > 1 exactly for d ≥ 3."
+    - name: "part_e_nonsingular_and_infinite_mean"
+      informal: "The Gram matrix is almost surely nonsingular for 1 ≤ n ≤ p, and for d = 1, 2 the mean of V is infinite for 2 ≤ n ≤ p."
+    - name: "pppMeasure_is_homogeneous_ppp"
+      informal: "The explicit random set has independent Poisson counts on disjoint sets of finite volume, with mean intensity times volume."
+    - name: "limit_objects_every_dimension"
+      informal: "In every dimension the second moment matrix of Ω is positive definite, and the supremum of |g(0)|² that defines the limit for d ≥ 3 lies in [0, 1] for every set of points."

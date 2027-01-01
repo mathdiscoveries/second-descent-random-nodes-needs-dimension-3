@@ -1,0 +1,166 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Second descent for random nodes needs dimension 3",
+  "description": "Lean 4 proofs for minimum-norm trigonometric interpolation at n i.i.d. uniform nodes on the d-dimensional torus (d ≥ 1), with the p integer frequencies in R Ω (Ω compact, convex, origin-symmetric, nonempty interior) as R → ∞ and p/n → γ > 1. Let V be the variance factor of independent mean-zero unit-variance real noise independent of the nodes. In probability: for d ≥ 3, V tends to a finite Poisson constant strictly decreasing in γ with limit 0 as γ → ∞; for d = 2, V/log n tends to a positive constant; for d = 1, log V/log n tends to an exponent above 1 depending only on γ via an integral equation. For every real trigonometric polynomial, σ > 0, and such noise, conditional risk is bounded in probability at every γ > 1 iff d ≥ 3. For d ∈ {1, 2} and R > 0, V has infinite mean for 2 ≤ n ≤ p. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "double descent",
+    "trigonometric interpolation",
+    "random nodes",
+    "random Vandermonde matrices",
+    "Poisson process",
+    "Paley-Wiener space",
+    "math.PR",
+    "stat.ML",
+    "MSC 2020: 60B20",
+    "MSC 2020: 42A15"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25860477",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/second-descent-random-nodes-needs-dimension-3",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "arXiv:2609.29286",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1202.3184",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1109/Allerton.2011.6120389",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/ISIT.2012.6283953",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1010.0624",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2010.01851",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1903.08560",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0701781",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1137/S0036141003432316",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2006.08495",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.30338",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1903.07571",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2008.03365",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2205.13525",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/j.jcp.2013.03.041",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2308.00617",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2407.10313",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1907.07119",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1812.08645",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1909.01927",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0802.3570",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0802.3572",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1602.02815",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0804.3255",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1109/TSP.2011.2113177",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."
+}

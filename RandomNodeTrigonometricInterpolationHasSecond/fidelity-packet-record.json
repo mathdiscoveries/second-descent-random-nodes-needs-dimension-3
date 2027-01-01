@@ -1,0 +1,375 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "dd9d700e4e5fb86631dced6aad8679c45512795c748b476d2370941137bb6bef",
+    "lake-manifest.json": "c3f894b3cd9bd62d3aa5933e7a1922011365867a40526f092405ced97ccbaf0f",
+    "lakefile.toml": "9ff76a38a765d46de0ec51f0817b5a094a036266ff4b1e1468880beab8ece06b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "428712299ca294ffb67a9eacfaa517cc4fc440a52053b264e3f80b8536f05c58",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.mk",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.rec",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.mk",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.rec",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+        "details": [
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.condRisk",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Tau",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.gramMinEig",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.interpBias",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invENN",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Matrix"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noiseV",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Matrix"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+        "details": [
+          "ENNReal.toReal",
+          "Real.log",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+        "details": [
+          "ENNReal.toReal",
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp",
+        "details": [
+          "ENNReal.toNNReal",
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwFun",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwGradSup",
+        "details": [
+          "SupSet.sSup",
+          "deriv"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwNormSq",
+        "details": [
+          "ENNReal.toReal",
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwValSup",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+        "details": [
+          "ENNReal.toReal",
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension": "∃ (d : ℕ) (Ω : Set (Fin d → ℝ)) (_ : IsCompact Ω) (_ : Convex ℝ Ω) (_ : (interior Ω).Nonempty) (_ : ∀ w ∈ Ω, -w ∈ Ω), True",
+      "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law": "∃ (d : ℕ) (_ : 1 ≤ d) (Ω : Set (Fin d → ℝ)) (_ : IsCompact Ω) (_ : Convex ℝ Ω) (_ : (interior Ω).Nonempty) (_ : ∀ w ∈ Ω, -w ∈ Ω), True",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue": "True",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law": "∃ (Ω : Set (Fin 2 → ℝ)) (_ : IsCompact Ω) (_ : Convex ℝ Ω) (_ : (interior Ω).Nonempty) (_ : ∀ w ∈ Ω, -w ∈ Ω), True",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit": "∃ (d : ℕ) (_ : 3 ≤ d) (Ω : Set (Fin d → ℝ)) (_ : IsCompact Ω) (_ : Convex ℝ Ω) (_ : (interior Ω).Nonempty) (_ : ∀ w ∈ Ω, -w ∈ Ω), True",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy": "∃ (d : ℕ) (_ : 1 ≤ d) (Ω : Set (Fin d → ℝ)) (_ : IsCompact Ω) (_ : Convex ℝ Ω) (_ : (interior Ω).Nonempty) (_ : ∀ w ∈ Ω, -w ∈ Ω) (c : (Fin d → ℤ) →₀ ℂ) (_ : RandomNodeTrigonometricInterpolationHasSecond.IsRealTrigPoly c) (σ : ℝ) (_ : 0 < σ), True",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean": "∃ (d : ℕ) (_ : 1 ≤ d) (Ω : Set (Fin d → ℝ)) (_ : IsCompact Ω) (_ : Convex ℝ Ω) (_ : (interior Ω).Nonempty) (_ : ∀ w ∈ Ω, -w ∈ Ω), True",
+      "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp": "∃ (d : ℕ) (_ : 1 ≤ d) (ρ : NNReal) (k : ℕ) (A : Fin k → Set (Fin d → ℝ)) (_ : ∀ (i : Fin k), MeasurableSet (A i)) (_ : ∀ (i : Fin k), MeasureTheory.volume (A i) ≠ ⊤) (_ : Pairwise fun (i j : Fin k) => Disjoint (A i) (A j)), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension": "a0fd7fad5f43a28f3ef7e1199599fc479c04e4d299e719ca87ce34e818d22903",
+      "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law": "0e5e6b5fc85a52704d609852d0e861c964cf2a7e47d17826aeee90b0258837ca",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue": "87276269ab6f358e84650d791e4d6958cfcf9a9554869a2fc4b18e1d2797f2b1",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law": "035ac10b086b710f7b386daa665de208255cb187038ee5f88b8870a464371c4a",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit": "92c8b567d5d44fccaa59f840360b3d37e346f6ab9a94d65632c87d33df04a911",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy": "088bdcf8ab6ee6154fcda8263289bb59aa34a143cec1f9a0a8428a08d2bb4b75",
+      "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean": "608890197686ebbe8d58bc8dc32065d56d0a53badae7e5c0e1e174ab6e49bce6",
+      "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp": "5c83774172697f295a3013da717fb04f1b14bf2d6a370d8818b04bccb572a091"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "RandomNodeTrigonometricInterpolationHasSecond"
+}

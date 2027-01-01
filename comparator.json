@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+    "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+    "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+    "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit",
+    "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy",
+    "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean",
+    "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp",
+    "RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

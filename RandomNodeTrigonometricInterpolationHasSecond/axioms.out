@@ -1,0 +1,3772 @@
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.abs_sub_round_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.badAt_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.badE_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.badE_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.badN_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.card_compl_goodI_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.card_not_good_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.cell_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.cell_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.cen_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.chernoff_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.circ_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.exists_cen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.exists_good_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.exists_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.exists_near_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.gcell_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.gcell_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.good_countBd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.good_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.grid_lintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.grid_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.lintegral_bad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.lintegral_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.lintegral_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurableSet_badAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurableSet_badE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurableSet_gcell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurableSet_mem_goodI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurableSet_nearI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurable_badN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurable_nsmul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurePreserving_comp_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurePreserving_fibres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.measurePreserving_nsmul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.near_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.near_markov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.norm_coe_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.nsmul_cen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.sum_assign_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.sum_assign_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.sum_not_good_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.sum_volume_gcell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.vol_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Cells.volume_badE_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.Dead.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.badChain_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.cellN_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_cellN_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_log_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_poly_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_poly_le_exp_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_rpow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.ev_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.exists_circF_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.exists_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.exists_eps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.exists_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.exists_prod_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.exists_truncF_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.image_congr_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.le_cellN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.lintegral_prod_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.measurableSet_badAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.measurableSet_badChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.measurable_circF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.measurable_truncF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.measurePreserving_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.measurePreserving_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.measure_preimage_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.mem_badChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.one_le_cellN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.prod_le_of_put_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.prod_univ_le_prod_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.tendsto_pc_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.volume_badChain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.volume_closedBall_tor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.volume_dead_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Chain.volume_low_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.ball_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.band_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.beta_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.card_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.cell_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.dead_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.dead_rare_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.dead_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.exp_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.exp_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.exponent_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.gain_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.good_wellCond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.k0_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.nsmul_norm_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.pbad_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.pc_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.pc_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.pc_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.real_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.setIntegral_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.volume_dead_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.DeadRare.volume_real_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.Jp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.abs_lr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.coe_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.exists_coe_mem_Ico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.exists_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.exists_gv_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.exists_gx_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.exists_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.exists_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.fac_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.fac_eval_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.fac_eval_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.fac_natDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.gx_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.log_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.lr_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.lr_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.norm_ce_coe_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.norm_fac_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.norm_lr_arg_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.norm_one_sub_ce_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.norm_one_sub_ce_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.one_sub_conj_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Dual.sum_ga_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.abs_bt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.bt_add_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.circleAverage_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.continuous_bt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.continuous_pk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.cos_im_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.cosh_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.cosh_sub_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integrable_bt_mul_pk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integrable_exp_abs_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integrable_exp_abs_mul_pk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integrable_pk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integral_bt_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integral_exp_abs_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integral_exp_abs_mul_pk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.integral_pk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.normSq_cosh_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.norm_inv_cosh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.pk_den_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.pk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.pk_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.pk_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.pk_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Kernel.re_inv_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.abs_im_le_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.abs_pre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.ach_antitoneOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.ach_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.ach_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.antitoneOn_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.cls_eq_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.cls_eq_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.coe_cyc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.cost_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.countIn_eq_setOf_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.cyc_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.cyc_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.disjoint_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.exists_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.ext_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.factorial_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.integrableOn_exp_ach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.integrableOn_mul_exp_ach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.isProbabilityMeasure_tor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.le_log_pat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.lt_integral_mul_exp_ach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.map_pre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.measurableSet_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.measurable_cyc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.mob_mob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.neg_div_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.norm_ext_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.norm_le_mob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.norm_mob_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.norm_zero_le_of_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.norm_zero_le_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.one_add_sq_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.one_sub_mul_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.pat_append_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.pat_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.prob_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.prob_no_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.regime_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.sum_dst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_cnt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_count_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_count_term_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_div_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_div_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_log_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_log_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_log_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_log_sq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_no_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_numI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_riemann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.tendsto_rpow_div_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.two_abs_freq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.two_abs_le_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.volume_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.volume_body_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.wT_le_exp_arcosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Lower.wT_le_of_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.card_nearI_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.ce_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.chr_eq_ce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.countBd_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.d1Integral_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.eq_zero_of_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.exists_Qf_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.exists_ev_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.exists_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.exists_exponent_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.exists_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.image_compl_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.le_wT_of_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.lintegral_cond_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.lintegral_exp_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.lintegral_exp_st_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.lintegral_prod_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.local_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.measurable_st' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.mem_Qf_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.noiseV_le_of_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.norm_coe_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.norm_tor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.prob_bad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Node.st_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.Gz_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.Psi_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.Psi_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.abs_arg_sub_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.ce_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.ce_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.ce_eq_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.ce_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.ce_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.ce_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.continuous_ce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.differentiableOn_Psi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.exists_ce_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.integral_ce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.lintegral_exp_Gz_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.norm_ce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.norm_mul_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Strip.one_sub_re_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.eventually_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.exists_L' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.exists_log_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.exists_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.exists_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.exists_scale_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.exists_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.loss_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.mean_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.one_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.pc_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim1Upper.size_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Dl_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Dl_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.KK_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.dens_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.exp_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.m_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.of_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.Reg.succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.abs_lowφ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.abs_tr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.ae_det_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.ae_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.aemeasurable_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.aemeasurable_det_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.aemeasurable_det_gP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.aemeasurable_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.aemeasurable_invSqrtDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.aemeasurable_residP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.aemeasurable_wP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.bonferroni' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.boxPts_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.boxS_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.cfgF_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.cfg_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.chr_toT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.clP_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.clP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.clP_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.clP_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.cnt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.cnt_nodeMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.cnt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.coe_repC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_dF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_dv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_joinMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_kF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_kP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_lowφ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_qT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_toT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_tr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.continuous_tr_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.coord_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.d2LimitC_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.d2LimitC_eq_KK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.dF_mul_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.dP_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.dP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.dP_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.detS_le_detL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.detS_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_gP_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_gP_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_gP_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_moment_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.det_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.disc_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.dv_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.eventually_forall_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.excess_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.exists_reg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.exp_cnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.exp_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.final_arith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.finite_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.form_coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.form_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gInf_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gInf_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gInf_det_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gT_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gT_sub_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_det_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_diag_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_diag_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_offdiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_quad_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.gradForm_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.iUnion_inter_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.infI_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.infI_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.infI_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.inner_clP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.inner_kP_dP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integrable_fullX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integrable_locY' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integrable_near_Dl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integrable_tr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integrable_tr_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_abs_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_tr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_tr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_tr_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.integral_tr_le_limI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.intensity_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.intensity_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.intervalIntegrable_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.invSqrtDet_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.invSqrtDet_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.join_palm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.kP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.law_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.law_detL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.le_integral_tr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.liftR_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.liftR_toT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.limI_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.limI_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lim_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.locS_insert_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.locS_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.locS_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.locY_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.locY_le_fullX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.locY_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.loss_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.loss_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lower_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lower_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lowφ_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lowφ_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lowφ_le_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lowφ_le_tr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.lowφ_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.map_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mean_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mean_cfgF_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mean_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mean_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurableSet_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurableSet_loc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurableSet_wT_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_Dl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_boxPts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_cfgF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_cnt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_detL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_detS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_det_gP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_det_gT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_det_loc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_det_smp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_finite_select' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_fullX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_locY' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_near_Dl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_residP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_residP_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_resid_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_resid_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_wT_loc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurable_wT_smp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.measurePreserving_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.memLp_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mem_fbox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mem_fbox_of_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mid_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mixed_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mp_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mp_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mp_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.mp_palm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.near_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.near_prob_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.near_prob_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.near_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.near_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.noise_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.noise_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_clP_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_eq_abs_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_exp_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_invsqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_kP_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_le_of_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.norm_sub_proj_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.palm_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.palm_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.phaseP_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.phase_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.psd_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.qT_diff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.qT_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.range_eq_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.range_joinMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.range_nodeMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.repC_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.repC_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.resid_add_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.resid_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.resid_image_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.resid_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.resid_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.resid_sub_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.rpow_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.shiftIso_dv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.shiftIso_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.sumX_conc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.sumX_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tail_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tail_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.taylor_kP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.taylor_kv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.taylor_wT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tendsto_det_gP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tendsto_invSqrtDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tendsto_inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tendsto_limI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tendsto_pc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tendsto_resid_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.toT_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.toT_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.trD_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_eq_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_le_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_lt_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.tr_sqrt_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.trace_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.trace_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.two_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.upper_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.var_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.vol_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.volume_ball_tor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.volume_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.volume_disc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.volume_ellipse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.volume_form_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.volume_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.volume_qT_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim2.wT_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.abs_cut_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.adm_locF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.adm_wP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.adm_wT_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.aemeasurable_recip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.aemeasurable_wP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.average_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.avg_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.avg_sq_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.continuous_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.continuous_kP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.continuous_kfun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.continuous_projR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_arg_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_eq_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_le_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_limit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.cut_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.d3LimitV_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.d3LimitV_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.eventually_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.finite_body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integrable_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integrable_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integrable_wP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integral_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integral_cfg_smp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integral_cut_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integral_near_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.integral_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.invENN_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.invENN_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.kP_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.lintegral_mono_gamma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.locF_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.locF_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.measurable_avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.measurable_invENN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.measurable_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.measurable_smp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.measureReal_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.memLp_kfun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.nodeEquiv_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.nodeEquiv_mp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.nodeEquiv_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.nodeRegime_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.norm_exp_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.norm_kP_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.norm_kfun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.prob_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.projR_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.recip_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.recip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.recip_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.recip_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.recip_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.second_moment_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.tail_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.tendsto_node_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.tendsto_node_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.tendsto_noiseV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.tendsto_pc_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.tendsto_recip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.tendsto_recip_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.volume_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.wP_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.wP_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.wP_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Dim3.wT_proj_cfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.cfg_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.const_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.image_compl_insertNth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.integral_insertNth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.integral_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.integral_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.measurable_cfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.norm_le_of_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.one_le_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.seen_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.FarPairs.term_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.analyticAt_eP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.cP_mul_cP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.cP_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.chi_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.chr_coe_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.clP_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.conj_cP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.continuous_eP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.continuous_eP_uncurry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.continuous_fP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.continuous_kP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.dP_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.det_gram_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.dv_eq_vQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.exists_nP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.inner_clP_clP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.inner_clP_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.inner_dP_nP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.inner_kP_kP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.inner_kP_nP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.inner_proj_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.inner_vQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.integral_stp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.integral_stp_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.kP_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.kv_eq_vQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.linearIndependent_kP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.measurable_stp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.memLp_cP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.memLp_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.mem_Qf_iff_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.mem_unitCell_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.norm_eP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.norm_flr_div_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.norm_kP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.norm_nP_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.resid_eq_re_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.stp_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_flr_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_inner_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_inner_vQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_matrix_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_mean_Qf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_pc_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_proj_vQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.tendsto_sum_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.volR_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.KernelLimit.volume_unitCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.abs_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.coe_pppIntensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.exists_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.exists_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.exists_nodeRegime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.finrank_span_kv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.gradForm_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.integrable_comp_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.integral_ge_of_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.integral_wT_Smp_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.integral_wT_Smp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.local_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.local_limit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.mean_box_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_gP_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_image_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_insert_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_ppp_inter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_resid_kP_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_wP_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.measurable_wT_Smp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.near_subset_selR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.tendsto_count_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.tendsto_count_pc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.tendsto_gP_iUnion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.tendsto_integral_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.tendsto_resid_kP_iUnion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LimitMean.wT_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.exists_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.local_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.localise_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.markov_removed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.mean_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.measurableSet_eq_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.near_markov_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.pbad_crude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.pbad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.sq_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.sqrt_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.tendsto_pow_mul_exp_neg_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.volume_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.LocalReduction.volume_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.Cd_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.CountBd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.LocBd.sum_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.LocBd.sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.LocBd.sum_le'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.Qf_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.TP_comp_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.TP_comp_nsmul_Qf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.TP_comp_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.TP_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.TP_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.TP_mul_mem_Qf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.card_ball_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.card_near_lat_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.chr_mem_TP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.chr_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.coe_eq_zero_iff_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.continuous_of_mem_TP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.countBd_lat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.countBd_of_nsmul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.dir_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.dir_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.eq_of_nsmul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.ev_mem_TP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_ev_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_localiser' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_norm_dv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_pc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_pc_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.exists_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.four_mul_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.hasDerivAt_ev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.integral_comp_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.integral_nsmul_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.lam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.loc_mem_TP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.measurePreserving_nsmul_tor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.norm_coe_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.norm_dir_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.norm_dir_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.norm_prod_dir_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.norm_prod_dir_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.norm_sq_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.norm_tor_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.nsmul_lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.nsmul_of_mem_lat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.nsmul_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.path_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.path_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.prod_dir_mem_TP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.sum_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.sum_inv_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Localiser.sum_lat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.ae_cdet_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.ae_cdet_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.cdet_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.chr_shiftT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.continuous_cdet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.continuous_shiftT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.exists_separating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.lintegral_cdet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.lintegral_line_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.lintegral_row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.log_norm_cdet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.measurable_stepW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.measurable_wT_smp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.measurePreserving_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.measurePreserving_smp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.measurePreserving_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.norm_cdet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.stepW_le_wT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.sum_lintegral_stepW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.MeanLog.sum_neg_log_stepW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Patch.exists_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Patch.exists_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Patch.norm_sum_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Patch.norm_sum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.Bnd_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.IsMul.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.IsMul.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.IsMul.one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.PA_le_Phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.PA_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.PA_rpow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.PB_le_Phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.abs_crs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.abs_lf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.abs_lf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.abs_sin_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.abs_sin_mul_sin_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.abs_sin_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.abs_sr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.chr_fq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.chr_ln' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.chr_mem_Bnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.coe_lf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.const_arith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.continuous_del' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.continuous_dv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.continuous_ln' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.continuous_of_mem_Bnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.cost_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.cross_sin_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.det_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.det_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.det_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.det_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.diff_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.diff_event_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.diff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.disc_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.dv_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.dv_op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.dv_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.ev_mem_Bnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_abs_lf_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_eps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_ev_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_kernel_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_sorted_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exists_unit_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.exp_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.factor_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.factor_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.far_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.fq_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.freq_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.freq_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.gT_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.gT_det_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.gT_det_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.gT_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.good_of_lists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.hasDerivAt_ev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.hasDerivAt_mul_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.hasDerivAt_sF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.inner_del' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.inner_dv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.integral_del_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.j1_comp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.kernel_ennreal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.kernel_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.kv_op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.le_of_rpow_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.le_pc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.le_tk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.le_tk'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.lintegral_PhiF_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.lintegral_j1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.lintegral_j1_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.lintegral_lf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.lintegral_rpow_Ioo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.lintegral_tor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.lintegral_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.ln_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.local_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.local_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurableSet_BigPhi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurableSet_TailJ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurableSet_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurableSet_nearI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurable_PhiF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurable_PhiF'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurable_j1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurable_lf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurable_sn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurable_tk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurable_tk'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurePreserving_comp_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.measurePreserving_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.mm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.mul_mem_Bnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.near_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.norm_del_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.norm_del_sq_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.norm_dv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.norm_nsmul_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.norm_stdE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.ofReal_mm_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.ofReal_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.one_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.one_le_rpow_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.one_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.pc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.pc_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.pow_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.put_back_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.put_back_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.rpow_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.rpow_neg_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.rpow_neg_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.rpow_neg_mono_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sF_isMul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sF_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sF_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.scale_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.small_errors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sn_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sn_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sr_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sr_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sr_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sr_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.sum_near_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.tail_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.tail_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.tendsto_pc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.tk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.two_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.two_point_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.volume_BigPhi_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.volume_TailJ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.volume_sub_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Planar.wide_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.abs_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.comp_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.inter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.meas'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.meas_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.Adm.union_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.abs_poi_term_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.ae_pi_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.ae_pppPoints_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.aemeasurable_ppp_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.cfg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.coe_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.cube_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.iUnion_boxCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_cfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_inside_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_pi_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_ppp_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_reg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.integral_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.map_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.map_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurableSet_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurableSet_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_cellShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_cell_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_liftR_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_of_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_reg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measurable_union_reg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.measureReal_seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.mem_boxCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.mem_pppPoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.pi_add_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.pi_smul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.poi_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.poisson_limit_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.regPts_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.repC_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.repC_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.seq_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.summable_poi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.summable_poi₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.tendsto_choose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.tendsto_one_sub_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.tendsto_sub_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.update_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PoissonLimit.volume_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto.probBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ProbTendstoAtTop.not_probBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.InB.exists_ev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.InB.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.InB.mul_chr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.InB.of_chr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.InB.of_ev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.InB.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.InB.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.exists_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.exists_mult' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.four_mul_le_norm_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.inB_mul_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.le_pc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.pc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.PutBack.pc_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Qf_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Regime.eventually_le_pc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Regime.eventually_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Regime.eventually_pc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Regime.ratio_pc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Regime.tendsto_det_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Regime.tendsto_log_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Regime.tendsto_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.catalanConstant_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.catalanConstant_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.condRisk_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.condRisk_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d1Integral_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d1Integral_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d1Tau_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d1Tau_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d1Theta_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d1Theta_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d2LimitC_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d2LimitC_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d3LimitV_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.d3LimitV_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.freq_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.freq_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.gramMinEig_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.gramMinEig_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.gram_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.gram_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.interpBias_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.interpBias_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.invENN_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.invENN_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.invSqrtDet_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.invSqrtDet_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.isRealTrigPoly_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.isRealTrigPoly_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.isUnitNoise_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.isUnitNoise_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.limit_objects_every_dimension_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.minNormCoeff_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.minNormCoeff_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.minNormInterpolant_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.minNormInterpolant_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.noiseVTop_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.noiseVTop_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.noiseV_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.noiseV_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.noise_part_law_inner_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.noise_part_law_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_a_dim1_exponent_and_eigenvalue_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_b_dim2_log_law_inner_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_b_dim2_log_law_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_c_dim3_finite_limit_inner_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_c_dim3_finite_limit_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_d_risk_dichotomy_inner_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_d_risk_dichotomy_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_e_nonsingular_and_infinite_mean_inner_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_e_nonsingular_and_infinite_mean_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppIntensity_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppIntensity_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppMeasure_is_homogeneous_ppp_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppMeasure_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppMeasure_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppPoints_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppPoints_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppSpace_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppSpace_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.probBounded_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.probBounded_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.probTendstoAtTop_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.probTendstoAtTop_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.probTendsto_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.probTendsto_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwFun_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwFun_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwGradMatrix_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwGradMatrix_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwGradSup_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwGradSup_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwNormSq_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwNormSq_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwValSup_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.pwValSup_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.regime_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.regime_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.secondMomentMatrix_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.secondMomentMatrix_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.trigPolyEval_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.trigPolyEval_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.unitCubeMeasure_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sanity.unitCubeMeasure_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.continuous_coeT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.differentiable_lineF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.exists_dotR_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.exists_factor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.exists_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.exists_prod_sublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.exists_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.holomorphic_sublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.lineF_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.line_sublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.lintegral_abs_inv_rpow_lt_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.norm_blaschke_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.norm_lineF_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.splits_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.splits_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.volume_le_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Sublevel.volume_le_of_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.correction_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.hasDerivAt_loc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.inner_dv_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.le_one_add_of_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.le_sq_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.mul_le_sq_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.real_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.real_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.Transfer.sum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.W_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.WellCond.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.WellCond.subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.abs_sqrt_resid_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.add_mem_Qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ae_apply_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ae_gram_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ae_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ae_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ae_wT_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.body_zero_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.boxS_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.card_assignments_option_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.cellCount_joint_hasLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.cellCount_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chain_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chain_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chr_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chr_add_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chr_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chr_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chr_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chr_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.chr_zero_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.coe_Qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.coe_liftR_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.coe_repC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.condRisk_decomposition_and_bias_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.conj_chr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.continuous_chr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.continuous_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.continuous_kv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.continuous_resid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.continuous_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Integral_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Integral_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Integral_hasDerivAt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Integral_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Integral_strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Integral_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Integral_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Tau_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Tau_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Tau_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Theta_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Theta_eq_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Theta_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Theta_strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1Theta_surjOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.d1_arcosh_mgf_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dP_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dead_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dead_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.delta_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.deriv_pwFun_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dim1_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dim1_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dim1_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dim2_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.dim3_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ev_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ev_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ev_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ev_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.eventually_support_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.existsUnique_d1Theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exists_balls_of_body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exists_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exists_extremal_ev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exists_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exists_normalized_ev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exists_regime_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exists_span_of_resid_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exp_div_cosh_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.exp_div_cosh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.far_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.finite_zeros_univariate_trig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.finrank_van_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.finset_sum_cellCount_hasLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.first_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.fourierInv_toLp_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.freq_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.freq_halfBox_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.freq_unitBox_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gP_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gP_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.good_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gradForm_apply_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gramMinEig_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gram_apply_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gram_eq_design_mul_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gram_halfBox_one_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gram_inv_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gram_posDef_of_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.gram_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.halfBox_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.halfBox_interior_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.halfBox_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.halfBox_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.hasDerivAt_pwFun_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.iUnion_boxS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.iUnion_inter_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.iUnion_unitCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.infinite_mean_dim_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.inner_kv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.inner_kv_kv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integrableOn_exp_neg_mul_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integrableOn_mul_exp_neg_mul_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integrable_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_chr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_chr_mul_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_exp_neg_mul_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_fourier_unitAddCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_mul_exp_neg_mul_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_norm_ev_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_norm_sq_pwFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_norm_sq_trigSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_prod_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_prod_fourier_mul_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_u_div_cosh_eq_two_catalan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.integral_wT_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.inv_le_resid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.lintegral_inv_Ioc_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.lintegral_inv_sq_Ioc_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.lintegral_poissonMeasure_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.localise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.localise_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.log_div_log_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.matrix_inv_one_fin1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.mean_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.mean_wP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.mean_wP_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurableSet_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_gP_ppp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_gP_ppp_inter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_liftR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_repC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_resid_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_wP_ppp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_wP_ppp_inter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_wT_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_wT_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.measurable_wT_selR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.mem_Qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.mem_van' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.mem_van_kv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff_minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff_norm_sq_eq_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant_interpolates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ncard_freq_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ncard_freq_unitBox_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.nearS_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.near_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.near_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.neg_mem_Qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.noiseV_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.noiseV_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.noise_part_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.norm_chr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.norm_ev_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.norm_ev_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.norm_exp_ofReal_mul_I_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.norm_inner_sq_le_resid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.norm_kv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.norm_sq_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.one_sub_le_integral_wT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pc_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pc_eq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.planar_tail_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.planar_tail_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.poisson_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pow_sub_pow_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pppGoodEvent_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pppPoints_inter_ncard_eq_tsum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.ppp_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.put_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwFun_eq_fourierInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix_posSemidef_and_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwGradSup_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwGradSup_le_four_pi_sq_secondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwNormSq_eq_mul_integral_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwValSup_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.pwValSup_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.radNoise_isUnitNoise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.resid_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.resid_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.resid_le_norm_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.resid_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.resid_range_eq_iInf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.sSup_eq_resid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix_det_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.shiftIso_kv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.smul_body_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.smul_mem_Qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.star_fourier_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.sublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tail_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tail_crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_d1Theta_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_d1Theta_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_dim1Good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_gP_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_gT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_law_wT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_mul_d1Tau_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_pc_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_resid_iUnion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_sub_one_mul_d1Tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_volume_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_volume_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_volume_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_wP_boxS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.tendsto_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.trace_inv_ge_inv_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.transfer_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.transfer_loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.transfer_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitBox_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitBox_interior_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitBox_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitBox_regime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitBox_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitCell_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitCell_pairwise_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitCubeMeasure_eq_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitCubeMeasure_nullSingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.unitCubeMeasure_preimage_cellShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.upperSemicontinuous_resid_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.van_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_body_pos_and_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_body_toReal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_gram_det_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_halfBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_nodes_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_nodes_univ_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_singleton_unitAddCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_square_fourier_det_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_torus_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_torus_univ_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_trig_zero_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.volume_unitBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wP_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wP_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_eq_sum_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_eq_zero_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wT_sub_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.wellCond_of_wT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.zero_mem_Qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RandomNodeTrigonometricInterpolationHasSecond.zero_mem_interior_of_body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

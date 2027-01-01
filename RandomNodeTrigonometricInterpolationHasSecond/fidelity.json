@@ -1,0 +1,774 @@
+{
+  "schema_version": 2,
+  "discipline": "stat-ml",
+  "sources_sha256": "60dac1111011886bd4fc9607c7cdda83922425c993b8a42e8ab6fefb590b3837",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 1388,
+    "compared_theorems": 8,
+    "supporting": 1380,
+    "note": "RandomNodeTrigonometricInterpolationHasSecond/Verify.lean runs #print axioms on 1,388 declarations: the 8 library theorems that prove the statements compared in Challenge.lean and 1,380 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. Each compared theorem has one."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "informal_statement": "The law of V in every dimension: a limit in probability that is strictly decreasing, positive and tends to 0 for d ≥ 3, a positive limit of V/log n for d = 2, and for d = 1 the exponent 2/θ − 1 with the unique root θ of the integral equation.",
+      "is_main": true,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+      "lean_statement_sha256": "0e5e6b5fc85a52704d609852d0e861c964cf2a7e47d17826aeee90b0258837ca",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RandomNodeTrigonometricInterpolationHasSecond.Sanity.noise_part_law_nonvacuous",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.noise_part_law` holds for every d >= 1, every compact convex symmetric body with nonempty interior and every sequence with R -> infinity and p/n -> gamma > 1. For d >= 3 it gives one function of gamma that is positive and strictly decreasing on (1, infinity), tends to 0 at infinity and is the limit of V in probability. For d = 2 it gives a positive limit of V/log n, so V grows like c log n. For d = 1 it states that the integral equation, which does not contain the body, has exactly one root in (0,1), that 2/theta - 1 > 1, and that log V/log n tends to this number in probability. Both d <= 2 branches make V tend to infinity at every fixed ratio, which is the \"only if d >= 3\" of the sentence. The theorem takes no published theorem as a premise."
+    },
+    {
+      "id": "C2",
+      "informal_statement": "Dimension one: the root θ(γ), the exponent τ(γ) with its continuity, monotonicity and behavior at both ends, the limits of log V/log n and of log λ/log n for the smallest eigenvalue λ of the Gram matrix, and V/n → ∞, all in probability.",
+      "is_main": true,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+      "lean_statement_sha256": "87276269ab6f358e84650d791e4d6958cfcf9a9554869a2fc4b18e1d2797f2b1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue` states each clause: the unique root for gamma > 1, tau > 1, continuity and strict decrease on (1, infinity), both limits with the constants 8G/pi and 8/pi, and for every admissible body in dimension one the limit of log V/log n, the divergence of V/n, the boundedness of log V/log n, and the limit -tau for the logarithm of the smallest eigenvalue. The function tau is defined without the body. The theorem has no outer binder, so a witness is inapplicable. `RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_a_dim1_exponent_and_eigenvalue_nonvacuous` shows that its inner hypotheses can be met together. The theorem takes no published theorem as a premise."
+    },
+    {
+      "id": "C3",
+      "informal_statement": "Dimension two: the second moment matrix, the quadratic form of the limiting gradient problem, the limit c(Ω, γ) of V/log n in probability, its finiteness, lower bound, strict monotonicity and behavior for large γ.",
+      "is_main": true,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+      "lean_statement_sha256": "035ac10b086b710f7b386daa665de208255cb187038ee5f88b8870a464371c4a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_b_dim2_log_law_nonvacuous",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law` states that the matrix q is symmetric positive semidefinite and represents the supremum for every u and every subset of the plane, hence for every sample of the Poisson process. For gamma > 1 it states that the mean of (det q)^(-1/2) is finite, that c > 0, the lower bound with det M, and the limit of V/log n in probability. It also states that the ratio to the lower bound tends to 1 and that c is strictly decreasing on (1, infinity). The value infinity for det q = 0 is built into `RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet`. The theorem takes no published theorem as a premise."
+    },
+    {
+      "id": "C4",
+      "informal_statement": "Dimension at least three: the limit v(Ω, γ) of V in probability, its finiteness, the bound 1/(γ − 1) ≤ v, strict monotonicity, v → ∞ as γ → 1+ and γ v → 1 as γ → ∞.",
+      "is_main": true,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit",
+      "lean_statement_sha256": "92c8b567d5d44fccaa59f840360b3d37e346f6ab9a94d65632c87d33df04a911",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_c_dim3_finite_limit_nonvacuous",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit` holds for every d >= 3. For gamma > 1 it states that the mean of 1/w is finite, v > 0, v >= 1/(gamma - 1) and V -> v in probability. It also states strict decrease on (1, infinity), divergence as gamma -> 1 from above, and gamma v -> 1 at infinity. The value infinity for w = 0 is built into `RandomNodeTrigonometricInterpolationHasSecond.invENN`, and `RandomNodeTrigonometricInterpolationHasSecond.d3LimitV` is (1/gamma) times the mean. The theorem takes no published theorem as a premise."
+    },
+    {
+      "id": "C5",
+      "informal_statement": "The minimum-norm interpolant, the decomposition of the conditional risk into bias and noise part, its divergence in probability for d = 1, 2, its window for d ≥ 3, and boundedness in probability at every γ > 1 exactly for d ≥ 3.",
+      "is_main": true,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy",
+      "lean_statement_sha256": "088bdcf8ab6ee6154fcda8263289bb59aa34a143cec1f9a0a8428a08d2bb4b75",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_d_risk_dichotomy_nonvacuous",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy` has four parts. The first states that the estimator interpolates and has the smallest coefficient norm among all interpolants with frequencies in Q_R, that Risk = B + sigma^2 V, and that 0 <= B <= the integral of f^2. It assumes R > 0, the frequencies of f in Q_R, a nonsingular Gram matrix and unit noise. The second states that the risk tends to infinity in probability for d = 1 and d = 2. The third states that the probability of the two-sided window tends to 1 for d >= 3 and every eta > 0, and that sigma^2 v tends to infinity as gamma -> 1 from above. The fourth states that the risk is bounded in probability at every gamma > 1 if and only if d >= 3. The expectation in the risk is over the noise with the nodes fixed, which models independence from the nodes. The noise model may change along the sequence, which is more general than the claim. The theorem takes no published theorem as a premise."
+    },
+    {
+      "id": "C6",
+      "informal_statement": "The Gram matrix is almost surely nonsingular for 1 ≤ n ≤ p, and for d = 1, 2 the mean of V is infinite for 2 ≤ n ≤ p.",
+      "is_main": true,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean",
+      "lean_statement_sha256": "608890197686ebbe8d58bc8dc32065d56d0a53badae7e5c0e1e174ab6e49bce6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RandomNodeTrigonometricInterpolationHasSecond.Sanity.part_e_nonsingular_and_infinite_mean_nonvacuous",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean` states that the set of node tuples with det(Phi Phi*) = 0 has probability 0 for every R > 0 and 1 <= n <= p(R). Rank below n is the same event. For d = 1 and d = 2 it states that the mean of V is infinite for every R > 0 and 2 <= n <= p(R), both for `RandomNodeTrigonometricInterpolationHasSecond.noiseV` and for `RandomNodeTrigonometricInterpolationHasSecond.noiseVTop`, which has the value infinity at a singular matrix. The theorem takes no published theorem as a premise."
+    },
+    {
+      "id": "C7",
+      "informal_statement": "The explicit random set has independent Poisson counts on disjoint sets of finite volume, with mean intensity times volume.",
+      "is_main": false,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp",
+      "lean_statement_sha256": "5c83774172697f295a3013da717fb04f1b14bf2d6a370d8818b04bccb572a091",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RandomNodeTrigonometricInterpolationHasSecond.Sanity.pppMeasure_is_homogeneous_ppp_nonvacuous",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp` states, for every intensity rho >= 0 and so for |Omega|/gamma, that the numbers of points in finitely many pairwise disjoint measurable sets of finite volume are independent with Poisson laws of means rho times the volume. This is the defining property of a homogeneous Poisson process. The counts use `Set.ncard`, which is 0 on an infinite set. For positive intensity the laws for all sets of finite volume together exclude an infinite count. The proof also shows directly that the counts are almost surely finite. The theorem takes no published theorem as a premise."
+    },
+    {
+      "id": "C8",
+      "informal_statement": "In every dimension the second moment matrix of Ω is positive definite, and the supremum of |g(0)|² that defines the limit for d ≥ 3 lies in [0, 1] for every set of points.",
+      "is_main": false,
+      "lean_theorem": "RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension",
+      "lean_statement_sha256": "a0fd7fad5f43a28f3ef7e1199599fc479c04e4d299e719ca87ce34e818d22903",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RandomNodeTrigonometricInterpolationHasSecond.Sanity.limit_objects_every_dimension_nonvacuous",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension` states for every d and every admissible body that the matrix M is positive definite and that the supremum w lies in [0,1] for every subset of R^d, hence for every sample of the Poisson process. The theorem takes no published theorem as a premise."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.mk",
+      "kind": "junk_value_api",
+      "justification": "The integral of the noise and of its square. The field memLp puts each variable in L^2 of a probability measure, so both integrals exist and the value 0 for a function that is not integrable does not occur."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.rec",
+      "kind": "junk_value_api",
+      "justification": "The recursor repeats the fields of `RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise`. The field memLp puts each variable in L^2 of a probability measure, so both integrals exist."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference Z - L is taken in the real numbers, so nothing is truncated."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.mk",
+      "kind": "division_operator",
+      "justification": "The same real quotient as in `RandomNodeTrigonometricInterpolationHasSecond.Regime`. If the limit is gamma > 1, then n_m = 0 for only finitely many m."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.mk",
+      "kind": "junk_value_api",
+      "justification": "The same count of `RandomNodeTrigonometricInterpolationHasSecond.freq` as in `RandomNodeTrigonometricInterpolationHasSecond.Regime`. It is finite for a compact body, which every theorem with this hypothesis assumes."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.rec",
+      "kind": "division_operator",
+      "justification": "The recursor repeats the quotient of `RandomNodeTrigonometricInterpolationHasSecond.Regime`. If the limit is gamma > 1, then n_m = 0 for only finitely many m."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.rec",
+      "kind": "junk_value_api",
+      "justification": "The recursor repeats the count of `RandomNodeTrigonometricInterpolationHasSecond.Regime`, which is finite for a compact body."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime",
+      "kind": "division_operator",
+      "justification": "Real division by n_m. A term with n_m = 0 has the value 0. A limit gamma > 1, which the theorems assume, allows only finitely many such terms."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime",
+      "kind": "junk_value_api",
+      "justification": "`Set.ncard` of `RandomNodeTrigonometricInterpolationHasSecond.freq`. For a compact body this set of integer points is finite, so the count is the true one. Every theorem with this hypothesis assumes a compact body."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+      "kind": "division_operator",
+      "justification": "The denominators (2k+1)^2 are positive."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+      "kind": "junk_value_api",
+      "justification": "The series converges absolutely by comparison with the sum of 1/(2k+1)^2, so `tsum` is its sum."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.condRisk",
+      "kind": "junk_value_api",
+      "justification": "The inner integrand is a continuous function on a compact torus when the body is compact. The outer integrand is a polynomial of degree at most two in the noise, which is integrable under `RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise`. The proof of `RandomNodeTrigonometricInterpolationHasSecond.condRisk_decomposition_and_bias_bounds` shows this and gives the value."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.condRisk",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference of the interpolant and the target is taken in the complex numbers."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+      "kind": "division_operator",
+      "justification": "The function cosh is at least 1, so the denominator is not zero."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+      "kind": "junk_value_api",
+      "justification": "The integral converges for theta < 1. For theta >= 1 it diverges and the Lean value is 0. The theorems evaluate it at theta in (0,1)."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Tau",
+      "kind": "division_operator",
+      "justification": "Division by theta(gamma). For gamma > 1 this is positive by `RandomNodeTrigonometricInterpolationHasSecond.d1Theta_spec`."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+      "kind": "division_operator",
+      "justification": "Division by the number 2."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+      "kind": "junk_value_api",
+      "justification": "`Classical.epsilon` gives an arbitrary real number if the equation has no root. For gamma > 1 `RandomNodeTrigonometricInterpolationHasSecond.existsUnique_d1Theta` proves that there is exactly one root."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+      "kind": "division_operator",
+      "justification": "Real division by gamma^2. The theorems about this constant assume gamma > 1."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+      "kind": "junk_value_api",
+      "justification": "`ENNReal.toReal` sends an infinite mean to 0. `RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law` proves that the mean is finite for gamma > 1. The area of a compact body is finite."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+      "kind": "division_operator",
+      "justification": "Real division by gamma. The theorems about this constant assume gamma > 1."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+      "kind": "junk_value_api",
+      "justification": "`ENNReal.toReal` sends an infinite mean to 0. `RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit` proves that the mean is finite for d >= 3 and gamma > 1."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.gramMinEig",
+      "kind": "junk_value_api",
+      "justification": "For n >= 1 the matrix is Hermitian and has finitely many real eigenvalues, so the infimum is the smallest one. For n = 0 the set is empty and the value is 0. `RandomNodeTrigonometricInterpolationHasSecond.gramMinEig_bounds` proves that the value is positive for a nonsingular matrix with n >= 1, and n_m >= 1 holds eventually."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.gram",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference of two nodes is taken in the circle group."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.interpBias",
+      "kind": "junk_value_api",
+      "justification": "For a compact body the integrand is the squared modulus of a finite trigonometric sum on a compact torus, so it is integrable."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.interpBias",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference is taken in the complex numbers."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invENN",
+      "kind": "division_operator",
+      "justification": "The inverse is taken only in the branch 0 < w. The other branch has the value infinity."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+      "kind": "division_operator",
+      "justification": "The inverse is taken only in the branch where the determinant is positive, and there its square root is positive."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+      "kind": "junk_value_api",
+      "justification": "`Real.sqrt` is taken only in the branch where the determinant is positive."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff",
+      "kind": "division_operator",
+      "justification": "The matrix inverse is 0 at a singular matrix. Interpolation and minimality in `RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy` assume a nonzero determinant."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noiseV",
+      "kind": "division_operator",
+      "justification": "The matrix inverse is 0 at a singular matrix. `RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean` proves that singular matrices have probability 0 for 1 <= n <= p(R), so limits in probability and means do not depend on this value."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+      "kind": "division_operator",
+      "justification": "The quotient by log n_m has a zero denominator only for n_m <= 1, which happens for finitely many m. The quotient 2/theta has theta > 0, and cosh is positive."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+      "kind": "junk_value_api",
+      "justification": "The integral converges for theta in (0,1), where it is evaluated. The logarithm of V is taken at V > 0 except on a null set of node tuples and for finitely many m."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference 2/theta - 1 is taken in the real numbers."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+      "kind": "division_operator",
+      "justification": "The denominators are log n_m and n_m, which are positive for all but finitely many m, the number pi, and the number 2."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+      "kind": "junk_value_api",
+      "justification": "The logarithms are taken of V and of the smallest eigenvalue. `RandomNodeTrigonometricInterpolationHasSecond.gramMinEig_bounds` shows that both are positive for a nonsingular matrix with n >= 1, and singular matrices have probability 0."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+      "kind": "nat_truncating_sub",
+      "justification": "The differences gamma - 1 and tau - 1 are taken in the real numbers."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+      "kind": "division_operator",
+      "justification": "The lower bound has the denominator 4 pi gamma^2 sqrt(det M), which is positive for gamma > 1 because the theorem proves det M > 0. The ratio divides by this positive lower bound. The quotient by log n_m has a zero denominator for only finitely many m."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+      "kind": "junk_value_api",
+      "justification": "The area of a compact body is finite, and det M > 0 is part of the theorem. The logarithm of n_m is positive for all but finitely many m."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit",
+      "kind": "division_operator",
+      "justification": "The quotient 1/(gamma - 1) is stated for gamma > 1."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference gamma - 1 is taken in the real numbers."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy",
+      "kind": "junk_value_api",
+      "justification": "The integral of (Re f)^2 has a continuous integrand on a compact torus, so it exists."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference sigma^2 v - eta is taken in the real numbers."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean",
+      "kind": "junk_value_api",
+      "justification": "`Set.ncard` of `RandomNodeTrigonometricInterpolationHasSecond.freq` is the true count, because the body is compact and the set of frequencies is finite."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+      "kind": "division_operator",
+      "justification": "Real division by gamma. The theorems that use the intensity |Omega|/gamma assume gamma > 1."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+      "kind": "junk_value_api",
+      "justification": "The volume of a compact body is finite, and the quotient is not negative for gamma > 0, so neither conversion changes the value in the theorems."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp",
+      "kind": "junk_value_api",
+      "justification": "The sets have finite volume by hypothesis, so the conversion of the volume is exact. `Set.ncard` is 0 on an infinite set. The proof shows that the counts are almost surely finite, through `RandomNodeTrigonometricInterpolationHasSecond.pppGoodEvent_ae` and `RandomNodeTrigonometricInterpolationHasSecond.pppPoints_inter_ncard_eq_tsum`."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwFun",
+      "kind": "junk_value_api",
+      "justification": "For a compact set and G in L^2 of it the integrand is integrable. `RandomNodeTrigonometricInterpolationHasSecond.integral_norm_sq_pwFun` and `RandomNodeTrigonometricInterpolationHasSecond.hasDerivAt_pwFun_line` are proved for such G."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix",
+      "kind": "division_operator",
+      "justification": "Division by the number 2."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix",
+      "kind": "nat_truncating_sub",
+      "justification": "The differences in the off-diagonal entry are taken in the real numbers."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwGradSup",
+      "kind": "junk_value_api",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.pwGradSup_eq` identifies the supremum with a residual for an admissible body, so the set is nonempty and bounded above. `RandomNodeTrigonometricInterpolationHasSecond.hasDerivAt_pwFun_line` gives a true derivative for every G in L^2, so the value 0 of `deriv` at a function that is not differentiable does not occur."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwNormSq",
+      "kind": "junk_value_api",
+      "justification": "The volume of a compact body is finite. `RandomNodeTrigonometricInterpolationHasSecond.integral_norm_sq_pwFun` gives the value of the integral as the integral of |G|^2 over the body, for a compact body and G in L^2."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwValSup",
+      "kind": "junk_value_api",
+      "justification": "`RandomNodeTrigonometricInterpolationHasSecond.pwValSup_eq` identifies the supremum with a residual for an admissible body, so the set is nonempty and bounded above. `RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension` gives the range [0,1]."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+      "kind": "division_operator",
+      "justification": "The inverse of the volume. A compact body with nonempty interior has a positive finite volume."
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+      "kind": "junk_value_api",
+      "justification": "The volume of a compact body is finite, and the products of two coordinates are continuous and so integrable on it."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.noiseV",
+      "discipline": "stat-ml",
+      "canonical_reference": "Trevor Hastie, Andrea Montanari, Saharon Rosset and Ryan J. Tibshirani, \"Surprises in High-Dimensional Ridgeless Least Squares Interpolation\", arXiv:1903.08560, Section 2 and Lemma 1, for the variance of the minimum-norm estimator. In our write-up: Setting and definitions, the quantity V.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real part of the trace of the inverse of `RandomNodeTrigonometricInterpolationHasSecond.gram`. At a singular matrix Lean gives the inverse the value 0, so the value there is 0 and not infinity as in the written definition. `RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean` proves that this happens with probability 0 for 1 <= n <= p(R)."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.gram",
+      "discipline": "stat-ml",
+      "canonical_reference": "Roger A. Horn and Charles R. Johnson, \"Matrix Analysis\", Cambridge University Press. In our write-up: Setting and definitions, the matrix Phi Phi*.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The n x n matrix with entry (i, j) equal to the sum over k in `RandomNodeTrigonometricInterpolationHasSecond.freq` of exp(2 pi i k.(x_i - x_j)). This is Phi Phi* for the matrix Phi with entries exp(2 pi i k.x_j). The sum is a `finsum`, which is 0 if infinitely many terms are nonzero. Nothing is assumed about Omega, R or the nodes."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.freq",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Setting and definitions, the set Q_R.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The set of integer vectors k whose real coordinates form a point of R times the set Omega. The definition assumes nothing about Omega or R, so the set can be infinite. Compactness of the body, which makes it finite, is a hypothesis of the theorems."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto",
+      "discipline": "stat-ml",
+      "canonical_reference": "Patrick Billingsley, \"Probability and Measure\", Wiley. In our write-up: Setting and definitions, Limits.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For every eps > 0 the uniform measure of the node tuples with |Z_m - L| >= eps tends to 0. The functions Z_m are not assumed measurable. For a set that is not measurable, Lean takes its outer measure."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.Regime",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Setting and definitions, Limits.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Two conditions on the sequences: R_m tends to infinity, and the real number `Set.ncard` of `RandomNodeTrigonometricInterpolationHasSecond.freq` at R_m, divided by n_m, tends to gamma. `Set.ncard` is the number of elements when that set of integer points is finite and 0 when it is infinite; the definition puts no condition on Omega that makes the set finite, and for an m where it is infinite the quotient is 0. Nothing is assumed about gamma, and n_m <= p(R_m) is not required. A term with n_m = 0 has the quotient 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.gramMinEig",
+      "discipline": "stat-ml",
+      "canonical_reference": "Roger A. Horn and Charles R. Johnson, \"Matrix Analysis\", Cambridge University Press. In our write-up: Theorem (a), the number lambda_n.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real infimum of the real numbers that are eigenvalues of `RandomNodeTrigonometricInterpolationHasSecond.gram` with a nonzero complex eigenvector. For n = 0 there is no nonzero vector, the set is empty and the value is 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.ProbBounded",
+      "discipline": "stat-ml",
+      "canonical_reference": "A. W. van der Vaart, \"Asymptotic Statistics\", Cambridge University Press, 1998. In our write-up: Theorem (a) and Theorem (d).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For every eps > 0 there is a real M such that the uniform measure of the node tuples with |Z_m| > M is at most eps for all sufficiently large m. The condition is on large m and not on every m."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.ProbTendstoAtTop",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Setting and definitions, Limits.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For every real M the uniform measure of the node tuples with Z_m <= M tends to 0. The functions Z_m are not assumed measurable."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+      "discipline": "stat-ml",
+      "canonical_reference": "Steven R. Finch, \"Mathematical Constants\", Cambridge University Press, 2003. In our write-up: Theorem (a), the number G.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The sum over k >= 0 of (-1)^k/(2k+1)^2. The series converges absolutely."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.d1Tau",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Theorem (a), the exponent tau(gamma).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The number 2/theta - 1 with theta equal to `RandomNodeTrigonometricInterpolationHasSecond.d1Theta` at gamma. The body Omega does not occur in it. The definition assumes nothing about gamma."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Theorem (a), the number theta(gamma).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A chosen real number theta in (0,1) with `RandomNodeTrigonometricInterpolationHasSecond.d1Integral` at theta equal to pi gamma/2. The definition assumes nothing about gamma. If there is no such theta the value is an unspecified real number. `RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue` proves that there is exactly one for gamma > 1."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Theorem (a), the integral that determines theta(gamma).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The integral over u > 0 of exp(theta u)/cosh(u), for any real theta. It converges for theta < 1. For theta >= 1 it diverges, and Lean then gives the value 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Theorem (b), the constant c(Omega, gamma).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The number pi |Omega|/gamma^2 times the mean of `RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet` of `RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix` at the set `RandomNodeTrigonometricInterpolationHasSecond.pppPoints` under `RandomNodeTrigonometricInterpolationHasSecond.pppMeasure` with the intensity `RandomNodeTrigonometricInterpolationHasSecond.pppIntensity`. The definition is for any plane set Omega and any gamma. An infinite mean is converted to 0. `RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law` proves that the mean is finite for an admissible body and gamma > 1."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pppPoints",
+      "discipline": "stat-ml",
+      "canonical_reference": "J. F. C. Kingman, \"Poisson Processes\", Oxford University Press, 1993. In our write-up: The limit objects, the set Lambda.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The set of the points z + U for each integer vector z and each of the first N positions U of its cell, where N is the number in the sample. It is a set, so two equal positions give one point."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.PPPSpace",
+      "discipline": "stat-ml",
+      "canonical_reference": "J. F. C. Kingman, \"Poisson Processes\", Oxford University Press, 1993. In our write-up: The limit objects, the Poisson point process.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The type of samples: for every integer vector z a natural number and an infinite sequence of vectors in R^d. It is a type without a measure."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, The limit objects, the matrix q_gamma.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The symmetric 2 x 2 matrix built from three values of `RandomNodeTrigonometricInterpolationHasSecond.pwGradSup`, at (1,0), (0,1) and (1,1), by polarization. `RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law` proves for an admissible body that its quadratic form is the supremum for every u."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pwGradSup",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, The limit objects, the quadratic form of q_gamma.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The supremum of the squared modulus of the derivative at t = 0 of g(t u), over the functions g given by `RandomNodeTrigonometricInterpolationHasSecond.pwFun` with G in L^2(Omega), `RandomNodeTrigonometricInterpolationHasSecond.pwNormSq` at most 1, g(0) = 0 and g = 0 on Lambda. It is stated for the plane, as in the write-up. The derivative of a function that is not differentiable is 0 in Lean."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pwFun",
+      "discipline": "stat-ml",
+      "canonical_reference": "H. J. Landau, \"Necessary density conditions for sampling and interpolation of certain entire functions\", Acta Mathematica 117 (1967), 37-52. In our write-up: The limit objects, the functions g in H.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The function of x in R^d equal to the integral over Omega of G(w) exp(2 pi i w.x). The definition takes any function G. If the integrand is not integrable the value is 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pwNormSq",
+      "discipline": "stat-ml",
+      "canonical_reference": "H. J. Landau, \"Necessary density conditions for sampling and interpolation of certain entire functions\", Acta Mathematica 117 (1967), 37-52. In our write-up: The limit objects, the norm of H, with the factor |Omega|.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The volume of Omega times the integral over R^d of the squared modulus of `RandomNodeTrigonometricInterpolationHasSecond.pwFun`. The definition takes any Omega and G. An infinite volume, or an integrand that is not integrable, gives the value 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, The limit objects, the convention (det q)^(-1/2) = infinity if det q = 0.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The number (det A)^(-1/2) as an extended nonnegative number if det A > 0, and infinity if det A <= 0. The matrix A is any real 2 x 2 matrix."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, The limit objects, the intensity |Omega|/gamma.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The volume of Omega divided by gamma, as a nonnegative real number. The definition assumes nothing about gamma or Omega. A negative quotient, gamma = 0 and an infinite volume all give 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure",
+      "discipline": "stat-ml",
+      "canonical_reference": "J. F. C. Kingman, \"Poisson Processes\", Oxford University Press, 1993. In our write-up: The limit objects, the Poisson point process.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The product measure over all integer vectors z of a Poisson law of mean rho for the number and independent copies of `RandomNodeTrigonometricInterpolationHasSecond.unitCubeMeasure` for the positions. The parameter rho is a nonnegative real number, and rho = 0 is allowed. `RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp` proves the Poisson counts on disjoint sets of finite volume for d >= 1."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.unitCubeMeasure",
+      "discipline": "stat-ml",
+      "canonical_reference": "Patrick Billingsley, \"Probability and Measure\", Wiley. In our write-up: The limit objects, the Poisson point process.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The product over the d coordinates of Lebesgue measure restricted to [0,1). This is the uniform probability measure on the half-open unit cube."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+      "discipline": "stat-ml",
+      "canonical_reference": "V. D. Milman and A. Pajor, \"Isotropic position and inertia ellipsoids and zonoids of the unit ball of a normed n-dimensional space\", Lecture Notes in Mathematics 1376, Springer, 1989. In our write-up: Setting and definitions, the matrix M.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The d x d real matrix with entry (i, j) equal to the integral of w_i w_j over Omega divided by the volume of Omega. The definition assumes nothing about Omega. If the volume is 0 or infinite, the factor is 0 and so is the matrix."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Theorem (c), the constant v(Omega, gamma).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The number 1/gamma times the mean of `RandomNodeTrigonometricInterpolationHasSecond.invENN` of `RandomNodeTrigonometricInterpolationHasSecond.pwValSup` at the set `RandomNodeTrigonometricInterpolationHasSecond.pppPoints` under `RandomNodeTrigonometricInterpolationHasSecond.pppMeasure` with the intensity `RandomNodeTrigonometricInterpolationHasSecond.pppIntensity`. The definition is for any d, Omega and gamma. An infinite mean is converted to 0. `RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit` proves that the mean is finite for d >= 3, an admissible body and gamma > 1."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.pwValSup",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, The limit objects, the number w_gamma.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The supremum of |g(0)|^2 over the functions g given by `RandomNodeTrigonometricInterpolationHasSecond.pwFun` with G in L^2(Omega), `RandomNodeTrigonometricInterpolationHasSecond.pwNormSq` at most 1 and g = 0 on Lambda. Lambda is any subset of R^d. The real supremum of an unbounded set is 0 in Lean. `RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension` proves that the value lies in [0,1] for an admissible body."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.invENN",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, The limit objects, the convention 1/w = infinity if w = 0.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The number 1/w as an extended nonnegative number if w > 0, and infinity if w <= 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval",
+      "discipline": "stat-ml",
+      "canonical_reference": "A. Zygmund, \"Trigonometric Series\", Cambridge University Press. In our write-up: Setting and definitions, Statistical meaning, the polynomial f.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The value at a point of the torus of the finite sum of c_k exp(2 pi i k.x), for a finitely supported family c of complex coefficients. The value is complex."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.interpBias",
+      "discipline": "stat-ml",
+      "canonical_reference": "Trevor Hastie, Andrea Montanari, Saharon Rosset and Ryan J. Tibshirani, \"Surprises in High-Dimensional Ridgeless Least Squares Interpolation\", arXiv:1903.08560, Section 2 and Lemma 1, for the splitting of the risk into bias and variance. In our write-up: Setting and definitions, Statistical meaning, the term B.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The integral over the torus of the squared modulus of the difference between `RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant` for the data f(x_j) without noise and f, where f is `RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval` of c. The definition does not assume that f is real or that its frequencies lie in Q_R."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant",
+      "discipline": "stat-ml",
+      "canonical_reference": "Trevor Hastie, Andrea Montanari, Saharon Rosset and Ryan J. Tibshirani, \"Surprises in High-Dimensional Ridgeless Least Squares Interpolation\", arXiv:1903.08560, Section 2. In our write-up: Setting and definitions, Statistical meaning, the estimator.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The trigonometric polynomial with the coefficients `RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff`, as a function on the torus. At a singular matrix it is 0 and need not take the values y at the nodes."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff",
+      "discipline": "stat-ml",
+      "canonical_reference": "Trevor Hastie, Andrea Montanari, Saharon Rosset and Ryan J. Tibshirani, \"Surprises in High-Dimensional Ridgeless Least Squares Interpolation\", arXiv:1903.08560, Section 2. In our write-up: Setting and definitions, Statistical meaning, the estimator.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The coefficient at k of Phi* (Phi Phi*)^(-1) y if k is in `RandomNodeTrigonometricInterpolationHasSecond.freq`, and 0 otherwise. The data y are complex. At a singular matrix Lean gives the inverse the value 0, so all coefficients are 0 there. `RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy` proves interpolation and the smallest norm for a nonsingular matrix."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.condRisk",
+      "discipline": "stat-ml",
+      "canonical_reference": "Trevor Hastie, Andrea Montanari, Saharon Rosset and Ryan J. Tibshirani, \"Surprises in High-Dimensional Ridgeless Least Squares Interpolation\", arXiv:1903.08560, Section 2. In our write-up: Setting and definitions, Statistical meaning, the risk.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The integral over the noise space of the integral over the torus of the squared modulus of the difference between `RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant` for the data f(x_j) + sigma xi_j and f. The nodes are fixed. The definition assumes nothing about sigma, the noise or its measure, and an integral that does not exist has the value 0."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise",
+      "discipline": "stat-ml",
+      "canonical_reference": "Trevor Hastie, Andrea Montanari, Saharon Rosset and Ryan J. Tibshirani, \"Surprises in High-Dimensional Ridgeless Least Squares Interpolation\", arXiv:1903.08560, Section 2, for independent noise of mean zero and constant variance. In our write-up: Setting and definitions, Statistical meaning, the noise.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The measure is a probability measure, and the n real variables are in L^2, have mean 0, have second moment 1 and are independent. With mean 0 the second moment is the variance. The nodes do not occur in the definition."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.IsRealTrigPoly",
+      "discipline": "stat-ml",
+      "canonical_reference": "A. Zygmund, \"Trigonometric Series\", Cambridge University Press. In our write-up: Setting and definitions, Statistical meaning, the real polynomial f.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The condition that the imaginary part of `RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval` is 0 at every point of the torus. The zero polynomial satisfies it."
+    },
+    {
+      "decl": "RandomNodeTrigonometricInterpolationHasSecond.noiseVTop",
+      "discipline": "stat-ml",
+      "canonical_reference": "Trevor Hastie, Andrea Montanari, Saharon Rosset and Ryan J. Tibshirani, \"Surprises in High-Dimensional Ridgeless Least Squares Interpolation\", arXiv:1903.08560, Section 2 and Lemma 1, for the variance of the minimum-norm estimator. In our write-up: Setting and definitions, the quantity V with the value infinity if the rank is below n.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "An extended nonnegative number: infinity if the determinant of `RandomNodeTrigonometricInterpolationHasSecond.gram` is 0, and otherwise `RandomNodeTrigonometricInterpolationHasSecond.noiseV` converted to an extended nonnegative number."
+    }
+  ]
+}

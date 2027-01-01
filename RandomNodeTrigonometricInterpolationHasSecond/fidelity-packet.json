@@ -1,0 +1,752 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.IsRealTrigPoly",
+      "type": "{d : ℕ} → ((Fin d → ℤ) →₀ ℂ) → Prop",
+      "value": "fun {d : ℕ} (c : (Fin d → ℤ) →₀ ℂ) =>\n  ∀ (x : Fin d → UnitAddCircle), (RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c x).im = 0"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "prob",
+              "type": "MeasureTheory.IsProbabilityMeasure μΞ"
+            },
+            {
+              "binder": "explicit",
+              "name": "memLp",
+              "type": "∀ (j : Fin n), MeasureTheory.MemLp (ξ j) 2 μΞ"
+            },
+            {
+              "binder": "explicit",
+              "name": "mean_zero",
+              "type": "∀ (j : Fin n), ∫ (ω : Ξ), ξ j ω ∂μΞ = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "var_one",
+              "type": "∀ (j : Fin n), ∫ (ω : Ξ), ξ j ω ^ 2 ∂μΞ = 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "indep",
+              "type": "ProbabilityTheory.iIndepFun ξ μΞ"
+            }
+          ],
+          "name": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.mk",
+          "type": "∀ {n : ℕ} {Ξ : Type} [inst : MeasurableSpace Ξ] {μΞ : MeasureTheory.Measure Ξ} {ξ : Fin n → Ξ → ℝ},\n  MeasureTheory.IsProbabilityMeasure μΞ →\n    (∀ (j : Fin n), MeasureTheory.MemLp (ξ j) 2 μΞ) →\n      (∀ (j : Fin n), ∫ (ω : Ξ), ξ j ω ∂μΞ = 0) →\n        (∀ (j : Fin n), ∫ (ω : Ξ), ξ j ω ^ 2 ∂μΞ = 1) →\n          ProbabilityTheory.iIndepFun ξ μΞ → RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise μΞ ξ"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "prob",
+          "projection": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.prob",
+          "type": "MeasureTheory.IsProbabilityMeasure μΞ"
+        },
+        {
+          "binder": "explicit",
+          "name": "memLp",
+          "projection": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.memLp",
+          "type": "∀ (j : Fin n), MeasureTheory.MemLp (ξ j) 2 μΞ"
+        },
+        {
+          "binder": "explicit",
+          "name": "mean_zero",
+          "projection": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.mean_zero",
+          "type": "∀ (j : Fin n), ∫ (ω : Ξ), ξ j ω ∂μΞ = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "var_one",
+          "projection": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.var_one",
+          "type": "∀ (j : Fin n), ∫ (ω : Ξ), ξ j ω ^ 2 ∂μΞ = 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "indep",
+          "projection": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.indep",
+          "type": "ProbabilityTheory.iIndepFun ξ μΞ"
+        }
+      ],
+      "kind": "structure",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise",
+      "type": "{n : ℕ} → {Ξ : Type} → [inst : MeasurableSpace Ξ] → MeasureTheory.Measure Ξ → (Fin n → Ξ → ℝ) → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.PPPSpace",
+      "type": "ℕ → Type",
+      "value": "fun (d : ℕ) => (Fin d → ℤ) → ℕ × (ℕ → Fin d → ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.ProbBounded",
+      "type": "{d : ℕ} → (n : ℕ → ℕ) → ((m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) → Prop",
+      "value": "fun {d : ℕ} (n : ℕ → ℕ) (Z : (m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) =>\n  ∀ (ε : ENNReal),\n    0 < ε →\n      ∃ (M : ℝ),\n        ∀ᶠ (m : ℕ) in Filter.atTop, MeasureTheory.volume {x : Fin (n m) → Fin d → UnitAddCircle | M < |Z m x|} ≤ ε",
+      "value_typed": "fun {d : ℕ} (n : ℕ → ℕ) (Z : (m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) =>\n  ∀ (ε : ENNReal),\n    0 < ε →\n      ∃ (M : ℝ),\n        ∀ᶠ (m : ℕ) in Filter.atTop,\n          (MeasureTheory.volume : Set (Fin (n m) → Fin d → UnitAddCircle) → ENNReal)\n              {x : Fin (n m) → Fin d → UnitAddCircle | M < |Z m x|} ≤\n            ε"
+    },
+    {
+      "equations": [
+        {
+          "name": "RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto.eq_1",
+          "statement": "∀ {d : ℕ} (n : ℕ → ℕ) (Z : (m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) (L : ℝ), RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n Z L = ∀ ε > 0, Filter.Tendsto (fun (m : ℕ) => (MeasureTheory.volume : Set (Fin (n m) → Fin d → UnitAddCircle) → ENNReal) {x : Fin (n m) → Fin d → UnitAddCircle | ε ≤ |Z m x - L|}) Filter.atTop (nhds 0)"
+        }
+      ],
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto",
+      "type": "{d : ℕ} → (n : ℕ → ℕ) → ((m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) → ℝ → Prop",
+      "value": "fun {d : ℕ} (n : ℕ → ℕ) (Z : (m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) (L : ℝ) =>\n  ∀ ε > 0,\n    Filter.Tendsto (fun (m : ℕ) => MeasureTheory.volume {x : Fin (n m) → Fin d → UnitAddCircle | ε ≤ |Z m x - L|})\n      Filter.atTop (nhds 0)",
+      "value_typed": "fun {d : ℕ} (n : ℕ → ℕ) (Z : (m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) (L : ℝ) =>\n  ∀ ε > 0,\n    Filter.Tendsto\n      (fun (m : ℕ) =>\n        (MeasureTheory.volume : Set (Fin (n m) → Fin d → UnitAddCircle) → ENNReal)\n          {x : Fin (n m) → Fin d → UnitAddCircle | ε ≤ |Z m x - L|})\n      Filter.atTop (nhds 0)"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.ProbTendstoAtTop",
+      "type": "{d : ℕ} → (n : ℕ → ℕ) → ((m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) → Prop",
+      "value": "fun {d : ℕ} (n : ℕ → ℕ) (Z : (m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) =>\n  ∀ (M : ℝ),\n    Filter.Tendsto (fun (m : ℕ) => MeasureTheory.volume {x : Fin (n m) → Fin d → UnitAddCircle | Z m x ≤ M})\n      Filter.atTop (nhds 0)",
+      "value_typed": "fun {d : ℕ} (n : ℕ → ℕ) (Z : (m : ℕ) → (Fin (n m) → Fin d → UnitAddCircle) → ℝ) =>\n  ∀ (M : ℝ),\n    Filter.Tendsto\n      (fun (m : ℕ) =>\n        (MeasureTheory.volume : Set (Fin (n m) → Fin d → UnitAddCircle) → ENNReal)\n          {x : Fin (n m) → Fin d → UnitAddCircle | Z m x ≤ M})\n      Filter.atTop (nhds 0)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "R_top",
+              "type": "Filter.Tendsto R Filter.atTop Filter.atTop"
+            },
+            {
+              "binder": "explicit",
+              "name": "ratio",
+              "type": "Filter.Tendsto (fun (m : ℕ) => ↑(RandomNodeTrigonometricInterpolationHasSecond.freq Ω (R m)).ncard / ↑(n m)) Filter.atTop (nhds γ)",
+              "type_typed": "Filter.Tendsto (fun (m : ℕ) => (↑(RandomNodeTrigonometricInterpolationHasSecond.freq Ω (R m)).ncard : ℝ) / (↑(n m) : ℝ)) Filter.atTop (nhds γ)"
+            }
+          ],
+          "name": "RandomNodeTrigonometricInterpolationHasSecond.Regime.mk",
+          "type": "∀ {d : ℕ} {Ω : Set (Fin d → ℝ)} {γ : ℝ} {R : ℕ → ℝ} {n : ℕ → ℕ},\n  Filter.Tendsto R Filter.atTop Filter.atTop →\n    Filter.Tendsto (fun (m : ℕ) => ↑(RandomNodeTrigonometricInterpolationHasSecond.freq Ω (R m)).ncard / ↑(n m))\n        Filter.atTop (nhds γ) →\n      RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "R_top",
+          "projection": "RandomNodeTrigonometricInterpolationHasSecond.Regime.R_top",
+          "type": "Filter.Tendsto R Filter.atTop Filter.atTop"
+        },
+        {
+          "binder": "explicit",
+          "name": "ratio",
+          "projection": "RandomNodeTrigonometricInterpolationHasSecond.Regime.ratio",
+          "type": "Filter.Tendsto (fun (m : ℕ) => ↑(RandomNodeTrigonometricInterpolationHasSecond.freq Ω (R m)).ncard / ↑(n m)) Filter.atTop (nhds γ)",
+          "type_typed": "Filter.Tendsto (fun (m : ℕ) => (↑(RandomNodeTrigonometricInterpolationHasSecond.freq Ω (R m)).ncard : ℝ) / (↑(n m) : ℝ)) Filter.atTop (nhds γ)"
+        }
+      ],
+      "kind": "structure",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.Regime",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → ℝ → (ℕ → ℝ) → (ℕ → ℕ) → Prop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+      "type": "ℝ",
+      "value": "∑' (k : ℕ), (-1) ^ k / ↑(2 * k + 1) ^ 2",
+      "value_typed": "∑' (k : ℕ), (-1) ^ k / (↑(2 * k + 1) : ℝ) ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.condRisk",
+      "type": "{d n : ℕ} →\n  {Ξ : Type} →\n    [inst : MeasurableSpace Ξ] →\n      Set (Fin d → ℝ) →\n        ℝ → ((Fin d → ℤ) →₀ ℂ) → ℝ → MeasureTheory.Measure Ξ → (Fin n → Ξ → ℝ) → (Fin n → Fin d → UnitAddCircle) → ℝ",
+      "value": "fun {d n : ℕ} {Ξ : Type} [MeasurableSpace Ξ] (Ω : Set (Fin d → ℝ)) (R : ℝ) (c : (Fin d → ℤ) →₀ ℂ) (σ : ℝ)\n    (μΞ : MeasureTheory.Measure Ξ) (ξ : Fin n → Ξ → ℝ) (x : Fin n → Fin d → UnitAddCircle) =>\n  ∫ (ω : Ξ),\n    ∫ (t : Fin d → UnitAddCircle),\n      ‖RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant Ω R x\n              (fun (j : Fin n) => RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c (x j) + ↑(σ * ξ j ω)) t -\n            RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c t‖ ^\n        2 ∂μΞ",
+      "value_typed": "fun {d n : ℕ} {Ξ : Type} [MeasurableSpace Ξ] (Ω : Set (Fin d → ℝ)) (R : ℝ) (c : (Fin d → ℤ) →₀ ℂ) (σ : ℝ)\n    (μΞ : MeasureTheory.Measure Ξ) (ξ : Fin n → Ξ → ℝ) (x : Fin n → Fin d → UnitAddCircle) =>\n  ∫ (ω : Ξ),\n    ∫ (t : Fin d → UnitAddCircle),\n      ‖RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant Ω R x\n              (fun (j : Fin n) =>\n                RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c (x j) + (↑(σ * ξ j ω) : ℂ))\n              t -\n            RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c t‖ ^\n        2 ∂μΞ"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+      "type": "ℝ → ℝ",
+      "value": "fun (θ : ℝ) => ∫ (u : ℝ) in Set.Ioi 0, Real.exp (θ * u) / Real.cosh u"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.d1Tau",
+      "type": "ℝ → ℝ",
+      "value": "fun (γ : ℝ) => 2 / RandomNodeTrigonometricInterpolationHasSecond.d1Theta γ - 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta.eq_1",
+          "statement": "∀ (γ : ℝ), RandomNodeTrigonometricInterpolationHasSecond.d1Theta γ = Classical.epsilon fun (θ : ℝ) => θ ∈ Set.Ioo 0 1 ∧ RandomNodeTrigonometricInterpolationHasSecond.d1Integral θ = Real.pi * γ / 2"
+        }
+      ],
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+      "type": "ℝ → ℝ",
+      "value": "fun (γ : ℝ) =>\n  Classical.epsilon fun (θ : ℝ) =>\n    θ ∈ Set.Ioo 0 1 ∧ RandomNodeTrigonometricInterpolationHasSecond.d1Integral θ = Real.pi * γ / 2"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+      "type": "Set (Fin 2 → ℝ) → ℝ → ℝ",
+      "value": "fun (Ω : Set (Fin 2 → ℝ)) (γ : ℝ) =>\n  Real.pi * (MeasureTheory.volume Ω).toReal / γ ^ 2 *\n    (∫⁻ (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace 2),\n        RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet\n          (RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω\n            (RandomNodeTrigonometricInterpolationHasSecond.pppPoints\n              ω)) ∂RandomNodeTrigonometricInterpolationHasSecond.pppMeasure 2\n          (RandomNodeTrigonometricInterpolationHasSecond.pppIntensity Ω γ)).toReal",
+      "value_typed": "fun (Ω : Set (Fin 2 → ℝ)) (γ : ℝ) =>\n  Real.pi * ((MeasureTheory.volume : Set (Fin 2 → ℝ) → ENNReal) Ω).toReal / γ ^ 2 *\n    (∫⁻ (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace 2),\n        RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet\n          (RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω\n            (RandomNodeTrigonometricInterpolationHasSecond.pppPoints\n              ω)) ∂RandomNodeTrigonometricInterpolationHasSecond.pppMeasure 2\n          (RandomNodeTrigonometricInterpolationHasSecond.pppIntensity Ω γ)).toReal"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → ℝ → ℝ",
+      "value": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (γ : ℝ) =>\n  1 / γ *\n    (∫⁻ (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d),\n        RandomNodeTrigonometricInterpolationHasSecond.invENN\n          (RandomNodeTrigonometricInterpolationHasSecond.pwValSup Ω\n            (RandomNodeTrigonometricInterpolationHasSecond.pppPoints\n              ω)) ∂RandomNodeTrigonometricInterpolationHasSecond.pppMeasure d\n          (RandomNodeTrigonometricInterpolationHasSecond.pppIntensity Ω γ)).toReal"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.freq",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → ℝ → Set (Fin d → ℤ)",
+      "value": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) => {k : Fin d → ℤ | (fun (i : Fin d) => ↑(k i)) ∈ R • Ω}",
+      "value_typed": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) => {k : Fin d → ℤ | (fun (i : Fin d) => (↑(k i) : ℝ)) ∈ R • Ω}"
+    },
+    {
+      "equations": [
+        {
+          "name": "RandomNodeTrigonometricInterpolationHasSecond.gram.eq_1",
+          "statement": "∀ {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) (i j : Fin n), RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x i j = ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R), ∏ a : Fin d, (fourier (k a) : AddCircle 1 → ℂ) (x i a - x j a)"
+        }
+      ],
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.gram",
+      "type": "{d n : ℕ} → Set (Fin d → ℝ) → ℝ → (Fin n → Fin d → UnitAddCircle) → Matrix (Fin n) (Fin n) ℂ",
+      "value": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) (i j : Fin n) =>\n  ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R),\n    ∏ a : Fin d, (fourier (k a)) (x i a - x j a)",
+      "value_typed": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) (i j : Fin n) =>\n  ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R),\n    ∏ a : Fin d, (fourier (k a) : AddCircle 1 → ℂ) (x i a - x j a)"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.gramMinEig",
+      "type": "{d n : ℕ} → Set (Fin d → ℝ) → ℝ → (Fin n → Fin d → UnitAddCircle) → ℝ",
+      "value": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) =>\n  sInf\n    {lam : ℝ |\n      ∃ (v : Fin n → ℂ), v ≠ 0 ∧ (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x).mulVec v = ↑lam • v}",
+      "value_typed": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) =>\n  sInf\n    {lam : ℝ |\n      ∃ (v : Fin n → ℂ), v ≠ 0 ∧ (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x).mulVec v = (↑lam : ℂ) • v}"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.interpBias",
+      "type": "{d n : ℕ} → Set (Fin d → ℝ) → ℝ → ((Fin d → ℤ) →₀ ℂ) → (Fin n → Fin d → UnitAddCircle) → ℝ",
+      "value": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (c : (Fin d → ℤ) →₀ ℂ) (x : Fin n → Fin d → UnitAddCircle) =>\n  ∫ (t : Fin d → UnitAddCircle),\n    ‖RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant Ω R x\n            (fun (j : Fin n) => RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c (x j)) t -\n          RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c t‖ ^\n      2"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.invENN",
+      "type": "ℝ → ENNReal",
+      "value": "fun (w : ℝ) => if 0 < w then ENNReal.ofReal w⁻¹ else ⊤"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+      "type": "Matrix (Fin 2) (Fin 2) ℝ → ENNReal",
+      "value": "fun (A : Matrix (Fin 2) (Fin 2) ℝ) => if 0 < A.det then ENNReal.ofReal (√A.det)⁻¹ else ⊤"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff",
+      "type": "{d n : ℕ} → Set (Fin d → ℝ) → ℝ → (Fin n → Fin d → UnitAddCircle) → (Fin n → ℂ) → (Fin d → ℤ) → ℂ",
+      "value": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) (y : Fin n → ℂ) (k : Fin d → ℤ) =>\n  if k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R then\n    ∑ i : Fin n,\n      ∑ j : Fin n,\n        (∏ a : Fin d, star ((fourier (k a)) (x i a))) *\n            (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x)⁻¹ i j *\n          y j\n  else 0",
+      "value_typed": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) (y : Fin n → ℂ) (k : Fin d → ℤ) =>\n  if k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R then\n    ∑ i : Fin n,\n      ∑ j : Fin n,\n        (∏ a : Fin d, star ((fourier (k a) : AddCircle 1 → ℂ) (x i a))) *\n            (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x)⁻¹ i j *\n          y j\n  else 0"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant",
+      "type": "{d n : ℕ} → Set (Fin d → ℝ) → ℝ → (Fin n → Fin d → UnitAddCircle) → (Fin n → ℂ) → (Fin d → UnitAddCircle) → ℂ",
+      "value": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) (y : Fin n → ℂ)\n    (t : Fin d → UnitAddCircle) =>\n  ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R),\n    RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff Ω R x y k * ∏ a : Fin d, (fourier (k a)) (t a)",
+      "value_typed": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) (y : Fin n → ℂ)\n    (t : Fin d → UnitAddCircle) =>\n  ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R),\n    RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff Ω R x y k *\n      ∏ a : Fin d, (fourier (k a) : AddCircle 1 → ℂ) (t a)"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.noiseV",
+      "type": "{d n : ℕ} → Set (Fin d → ℝ) → ℝ → (Fin n → Fin d → UnitAddCircle) → ℝ",
+      "value": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) =>\n  (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x)⁻¹.trace.re"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.noiseVTop",
+      "type": "{d n : ℕ} → Set (Fin d → ℝ) → ℝ → (Fin n → Fin d → UnitAddCircle) → ENNReal",
+      "value": "fun {d n : ℕ} (Ω : Set (Fin d → ℝ)) (R : ℝ) (x : Fin n → Fin d → UnitAddCircle) =>\n  if (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x).det = 0 then ⊤\n  else ENNReal.ofReal (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω R x)"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → ℝ → NNReal",
+      "value": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (γ : ℝ) => ((MeasureTheory.volume Ω).toReal / γ).toNNReal",
+      "value_typed": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (γ : ℝ) =>\n  (((MeasureTheory.volume : Set (Fin d → ℝ) → ENNReal) Ω).toReal / γ).toNNReal"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure",
+      "type": "(d : ℕ) → NNReal → MeasureTheory.Measure (RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d)",
+      "value": "fun (d : ℕ) (ρ : NNReal) =>\n  MeasureTheory.Measure.infinitePi fun (x : Fin d → ℤ) =>\n    (ProbabilityTheory.poissonMeasure ρ).prod\n      (MeasureTheory.Measure.infinitePi fun (x : ℕ) => RandomNodeTrigonometricInterpolationHasSecond.unitCubeMeasure d)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pppPoints",
+      "type": "{d : ℕ} → RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d → Set (Fin d → ℝ)",
+      "value": "fun {d : ℕ} (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d) =>\n  {x : Fin d → ℝ | ∃ (z : Fin d → ℤ), ∃ i < (ω z).1, ∀ (a : Fin d), x a = ↑(z a) + (ω z).2 i a}",
+      "value_typed": "fun {d : ℕ} (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d) =>\n  {x : Fin d → ℝ | ∃ (z : Fin d → ℤ), ∃ i < (ω z).1, ∀ (a : Fin d), x a = (↑(z a) : ℝ) + (ω z).2 i a}"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pwFun",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → ((Fin d → ℝ) → ℂ) → (Fin d → ℝ) → ℂ",
+      "value": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (G : (Fin d → ℝ) → ℂ) (x : Fin d → ℝ) =>\n  ∫ (w : Fin d → ℝ) in Ω, G w * Complex.exp (2 * ↑Real.pi * Complex.I * ∑ i : Fin d, ↑(w i * x i))",
+      "value_typed": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (G : (Fin d → ℝ) → ℂ) (x : Fin d → ℝ) =>\n  ∫ (w : Fin d → ℝ) in Ω, G w * Complex.exp (2 * (↑Real.pi : ℂ) * Complex.I * ∑ i : Fin d, (↑(w i * x i) : ℂ))"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix",
+      "type": "Set (Fin 2 → ℝ) → Set (Fin 2 → ℝ) → Matrix (Fin 2) (Fin 2) ℝ",
+      "value": "fun (Ω Λ : Set (Fin 2 → ℝ)) =>\n  have e0 := ![1, 0];\n  have e1 := ![0, 1];\n  have q00 := RandomNodeTrigonometricInterpolationHasSecond.pwGradSup Ω Λ e0;\n  have q11 := RandomNodeTrigonometricInterpolationHasSecond.pwGradSup Ω Λ e1;\n  have q01 := (RandomNodeTrigonometricInterpolationHasSecond.pwGradSup Ω Λ (e0 + e1) - q00 - q11) / 2;\n  !![q00, q01; q01, q11]"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pwGradSup",
+      "type": "Set (Fin 2 → ℝ) → Set (Fin 2 → ℝ) → (Fin 2 → ℝ) → ℝ",
+      "value": "fun (Ω Λ : Set (Fin 2 → ℝ)) (u : Fin 2 → ℝ) =>\n  sSup\n    {r : ℝ |\n      ∃ (G : (Fin 2 → ℝ) → ℂ),\n        MeasureTheory.MemLp G 2 (MeasureTheory.volume.restrict Ω) ∧\n          RandomNodeTrigonometricInterpolationHasSecond.pwNormSq Ω G ≤ 1 ∧\n            RandomNodeTrigonometricInterpolationHasSecond.pwFun Ω G 0 = 0 ∧\n              (∀ x ∈ Λ, RandomNodeTrigonometricInterpolationHasSecond.pwFun Ω G x = 0) ∧\n                r = ‖deriv (fun (t : ℝ) => RandomNodeTrigonometricInterpolationHasSecond.pwFun Ω G (t • u)) 0‖ ^ 2}"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pwNormSq",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → ((Fin d → ℝ) → ℂ) → ℝ",
+      "value": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (G : (Fin d → ℝ) → ℂ) =>\n  (MeasureTheory.volume Ω).toReal * ∫ (x : Fin d → ℝ), ‖RandomNodeTrigonometricInterpolationHasSecond.pwFun Ω G x‖ ^ 2",
+      "value_typed": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (G : (Fin d → ℝ) → ℂ) =>\n  ((MeasureTheory.volume : Set (Fin d → ℝ) → ENNReal) Ω).toReal *\n    ∫ (x : Fin d → ℝ), ‖RandomNodeTrigonometricInterpolationHasSecond.pwFun Ω G x‖ ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pwValSup",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → Set (Fin d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (Ω Λ : Set (Fin d → ℝ)) =>\n  sSup\n    {r : ℝ |\n      ∃ (G : (Fin d → ℝ) → ℂ),\n        MeasureTheory.MemLp G 2 (MeasureTheory.volume.restrict Ω) ∧\n          RandomNodeTrigonometricInterpolationHasSecond.pwNormSq Ω G ≤ 1 ∧\n            (∀ x ∈ Λ, RandomNodeTrigonometricInterpolationHasSecond.pwFun Ω G x = 0) ∧\n              r = ‖RandomNodeTrigonometricInterpolationHasSecond.pwFun Ω G 0‖ ^ 2}"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+      "type": "{d : ℕ} → Set (Fin d → ℝ) → Matrix (Fin d) (Fin d) ℝ",
+      "value": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (i j : Fin d) => (MeasureTheory.volume Ω).toReal⁻¹ * ∫ (w : Fin d → ℝ) in Ω, w i * w j",
+      "value_typed": "fun {d : ℕ} (Ω : Set (Fin d → ℝ)) (i j : Fin d) =>\n  ((MeasureTheory.volume : Set (Fin d → ℝ) → ENNReal) Ω).toReal⁻¹ * ∫ (w : Fin d → ℝ) in Ω, w i * w j"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval",
+      "type": "{d : ℕ} → ((Fin d → ℤ) →₀ ℂ) → (Fin d → UnitAddCircle) → ℂ",
+      "value": "fun {d : ℕ} (c : (Fin d → ℤ) →₀ ℂ) (x : Fin d → UnitAddCircle) =>\n  c.sum fun (k : Fin d → ℤ) (ck : ℂ) => ck * ∏ a : Fin d, (fourier (k a)) (x a)",
+      "value_typed": "fun {d : ℕ} (c : (Fin d → ℤ) →₀ ℂ) (x : Fin d → UnitAddCircle) =>\n  c.sum fun (k : Fin d → ℤ) (ck : ℂ) => ck * ∏ a : Fin d, (fourier (k a) : AddCircle 1 → ℂ) (x a)"
+    },
+    {
+      "kind": "def",
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.unitCubeMeasure",
+      "type": "(d : ℕ) → MeasureTheory.Measure (Fin d → ℝ)",
+      "value": "fun (d : ℕ) => MeasureTheory.Measure.pi fun (x : Fin d) => MeasureTheory.volume.restrict (Set.Ico 0 1)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.mk",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise.rec",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.mk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.mk",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.rec",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.Regime.rec",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.catalanConstant",
+      "details": [
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.condRisk",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Integral",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Tau",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d1Theta",
+      "details": [
+        "Classical.epsilon"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d2LimitC",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.d3LimitV",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.gramMinEig",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.interpBias",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invENN",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Matrix"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noiseV",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Matrix"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+      "details": [
+        "MeasureTheory.integral",
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+      "details": [
+        "ENNReal.toReal",
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppIntensity",
+      "details": [
+        "ENNReal.toReal",
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp",
+      "details": [
+        "ENNReal.toNNReal",
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwFun",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwGradSup",
+      "details": [
+        "SupSet.sSup",
+        "deriv"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwNormSq",
+      "details": [
+        "ENNReal.toReal",
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.pwValSup",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix",
+      "details": [
+        "ENNReal.toReal",
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.limit_objects_every_dimension",
+      "statement": "∀ {d : ℕ} (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).PosDef ∧ ∀ (Λ : Set (Fin d → ℝ)), RandomNodeTrigonometricInterpolationHasSecond.pwValSup Ω Λ ∈ Set.Icc 0 1",
+      "statement_sha256": "a0fd7fad5f43a28f3ef7e1199599fc479c04e4d299e719ca87ce34e818d22903"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.noise_part_law",
+      "statement": "∀ {d : ℕ}, 1 ≤ d → ∀ (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (3 ≤ d → ∃ (v : ℝ → ℝ), StrictAntiOn v (Set.Ioi 1) ∧ (∀ γ > 1, 0 < v γ) ∧ Filter.Tendsto v Filter.atTop (nhds 0) ∧ ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) (v γ)) ∧ (d = 2 → ∃ (c : ℝ → ℝ), (∀ γ > 1, 0 < c γ) ∧ ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x / Real.log ↑(n m)) (c γ)) ∧ (d = 1 → ∀ γ > 1, (∃! θ : ℝ, θ ∈ Set.Ioo 0 1 ∧ ∫ (u : ℝ) in Set.Ioi 0, Real.exp (θ * u) / Real.cosh u = Real.pi * γ / 2) ∧ ∀ θ ∈ Set.Ioo 0 1, ∫ (u : ℝ) in Set.Ioi 0, Real.exp (θ * u) / Real.cosh u = Real.pi * γ / 2 → 1 < 2 / θ - 1 ∧ ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) / Real.log ↑(n m)) (2 / θ - 1))",
+      "statement_sha256": "0e5e6b5fc85a52704d609852d0e861c964cf2a7e47d17826aeee90b0258837ca",
+      "statement_typed": "∀ {d : ℕ}, 1 ≤ d → ∀ (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (3 ≤ d → ∃ (v : ℝ → ℝ), StrictAntiOn v (Set.Ioi 1) ∧ (∀ γ > 1, 0 < v γ) ∧ Filter.Tendsto v Filter.atTop (nhds 0) ∧ ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) (v γ)) ∧ (d = 2 → ∃ (c : ℝ → ℝ), (∀ γ > 1, 0 < c γ) ∧ ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x / Real.log (↑(n m) : ℝ)) (c γ)) ∧ (d = 1 → ∀ γ > 1, (∃! θ : ℝ, θ ∈ Set.Ioo 0 1 ∧ ∫ (u : ℝ) in Set.Ioi 0, Real.exp (θ * u) / Real.cosh u = Real.pi * γ / 2) ∧ ∀ θ ∈ Set.Ioo 0 1, ∫ (u : ℝ) in Set.Ioi 0, Real.exp (θ * u) / Real.cosh u = Real.pi * γ / 2 → 1 < 2 / θ - 1 ∧ ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) / Real.log (↑(n m) : ℝ)) (2 / θ - 1))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.part_a_dim1_exponent_and_eigenvalue",
+      "statement": "(∀ γ > 1, (∃! θ : ℝ, θ ∈ Set.Ioo 0 1 ∧ RandomNodeTrigonometricInterpolationHasSecond.d1Integral θ = Real.pi * γ / 2) ∧ 1 < RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ) ∧ ContinuousOn RandomNodeTrigonometricInterpolationHasSecond.d1Tau (Set.Ioi 1) ∧ StrictAntiOn RandomNodeTrigonometricInterpolationHasSecond.d1Tau (Set.Ioi 1) ∧ Filter.Tendsto (fun (γ : ℝ) => (γ - 1) * RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ) (nhdsWithin 1 (Set.Ioi 1)) (nhds (8 * RandomNodeTrigonometricInterpolationHasSecond.catalanConstant / Real.pi)) ∧ Filter.Tendsto (fun (γ : ℝ) => γ * (RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ - 1)) Filter.atTop (nhds (8 / Real.pi)) ∧ ∀ (Ω : Set (Fin 1 → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) / Real.log ↑(n m)) (RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ) ∧ (RandomNodeTrigonometricInterpolationHasSecond.ProbTendstoAtTop n fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x / ↑(n m)) ∧ (RandomNodeTrigonometricInterpolationHasSecond.ProbBounded n fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) / Real.log ↑(n m)) ∧ RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.gramMinEig Ω (R m) x) / Real.log ↑(n m)) (-RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ)",
+      "statement_sha256": "87276269ab6f358e84650d791e4d6958cfcf9a9554869a2fc4b18e1d2797f2b1",
+      "statement_typed": "(∀ γ > 1, (∃! θ : ℝ, θ ∈ Set.Ioo 0 1 ∧ RandomNodeTrigonometricInterpolationHasSecond.d1Integral θ = Real.pi * γ / 2) ∧ 1 < RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ) ∧ ContinuousOn RandomNodeTrigonometricInterpolationHasSecond.d1Tau (Set.Ioi 1) ∧ StrictAntiOn RandomNodeTrigonometricInterpolationHasSecond.d1Tau (Set.Ioi 1) ∧ Filter.Tendsto (fun (γ : ℝ) => (γ - 1) * RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ) (nhdsWithin 1 (Set.Ioi 1)) (nhds (8 * RandomNodeTrigonometricInterpolationHasSecond.catalanConstant / Real.pi)) ∧ Filter.Tendsto (fun (γ : ℝ) => γ * (RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ - 1)) Filter.atTop (nhds (8 / Real.pi)) ∧ ∀ (Ω : Set (Fin 1 → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) / Real.log (↑(n m) : ℝ)) (RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ) ∧ (RandomNodeTrigonometricInterpolationHasSecond.ProbTendstoAtTop n fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x / (↑(n m) : ℝ)) ∧ (RandomNodeTrigonometricInterpolationHasSecond.ProbBounded n fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) / Real.log (↑(n m) : ℝ)) ∧ RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin 1 → UnitAddCircle) => Real.log (RandomNodeTrigonometricInterpolationHasSecond.gramMinEig Ω (R m) x) / Real.log (↑(n m) : ℝ)) (-RandomNodeTrigonometricInterpolationHasSecond.d1Tau γ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.part_b_dim2_log_law",
+      "statement": "∀ (Ω : Set (Fin 2 → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).PosDef ∧ 0 < (RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).det ∧ (∀ (Λ : Set (Fin 2 → ℝ)), (RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω Λ).PosSemidef ∧ ∀ (u : Fin 2 → ℝ), ∑ i : Fin 2, ∑ j : Fin 2, u i * RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω Λ i j * u j = RandomNodeTrigonometricInterpolationHasSecond.pwGradSup Ω Λ u) ∧ (∀ γ > 1, ∫⁻ (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace 2), RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet (RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω (RandomNodeTrigonometricInterpolationHasSecond.pppPoints ω)) ∂RandomNodeTrigonometricInterpolationHasSecond.pppMeasure 2 (RandomNodeTrigonometricInterpolationHasSecond.pppIntensity Ω γ) ≠ ⊤ ∧ 0 < RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ ∧ (MeasureTheory.volume Ω).toReal / (4 * Real.pi * γ ^ 2 * √(RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).det) ≤ RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ ∧ ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin 2 → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x / Real.log ↑(n m)) (RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ)) ∧ Filter.Tendsto (fun (γ : ℝ) => RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ / ((MeasureTheory.volume Ω).toReal / (4 * Real.pi * γ ^ 2 * √(RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).det))) Filter.atTop (nhds 1) ∧ StrictAntiOn (RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω) (Set.Ioi 1)",
+      "statement_sha256": "035ac10b086b710f7b386daa665de208255cb187038ee5f88b8870a464371c4a",
+      "statement_typed": "∀ (Ω : Set (Fin 2 → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).PosDef ∧ 0 < (RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).det ∧ (∀ (Λ : Set (Fin 2 → ℝ)), (RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω Λ).PosSemidef ∧ ∀ (u : Fin 2 → ℝ), ∑ i : Fin 2, ∑ j : Fin 2, u i * RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω Λ i j * u j = RandomNodeTrigonometricInterpolationHasSecond.pwGradSup Ω Λ u) ∧ (∀ γ > 1, ∫⁻ (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace 2), RandomNodeTrigonometricInterpolationHasSecond.invSqrtDet (RandomNodeTrigonometricInterpolationHasSecond.pwGradMatrix Ω (RandomNodeTrigonometricInterpolationHasSecond.pppPoints ω)) ∂RandomNodeTrigonometricInterpolationHasSecond.pppMeasure 2 (RandomNodeTrigonometricInterpolationHasSecond.pppIntensity Ω γ) ≠ ⊤ ∧ 0 < RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ ∧ ((MeasureTheory.volume : Set (Fin 2 → ℝ) → ENNReal) Ω).toReal / (4 * Real.pi * γ ^ 2 * √(RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).det) ≤ RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ ∧ ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin 2 → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x / Real.log (↑(n m) : ℝ)) (RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ)) ∧ Filter.Tendsto (fun (γ : ℝ) => RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω γ / (((MeasureTheory.volume : Set (Fin 2 → ℝ) → ENNReal) Ω).toReal / (4 * Real.pi * γ ^ 2 * √(RandomNodeTrigonometricInterpolationHasSecond.secondMomentMatrix Ω).det))) Filter.atTop (nhds 1) ∧ StrictAntiOn (RandomNodeTrigonometricInterpolationHasSecond.d2LimitC Ω) (Set.Ioi 1)"
+    },
+    {
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.part_c_dim3_finite_limit",
+      "statement": "∀ {d : ℕ}, 3 ≤ d → ∀ (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (∀ (Λ : Set (Fin d → ℝ)), RandomNodeTrigonometricInterpolationHasSecond.pwValSup Ω Λ ∈ Set.Icc 0 1) ∧ (∀ γ > 1, ∫⁻ (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d), RandomNodeTrigonometricInterpolationHasSecond.invENN (RandomNodeTrigonometricInterpolationHasSecond.pwValSup Ω (RandomNodeTrigonometricInterpolationHasSecond.pppPoints ω)) ∂RandomNodeTrigonometricInterpolationHasSecond.pppMeasure d (RandomNodeTrigonometricInterpolationHasSecond.pppIntensity Ω γ) ≠ ⊤ ∧ 0 < RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ ∧ 1 / (γ - 1) ≤ RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ ∧ ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → RandomNodeTrigonometricInterpolationHasSecond.ProbTendsto n (fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω (R m) x) (RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ)) ∧ StrictAntiOn (RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω) (Set.Ioi 1) ∧ Filter.Tendsto (RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω) (nhdsWithin 1 (Set.Ioi 1)) Filter.atTop ∧ Filter.Tendsto (fun (γ : ℝ) => γ * RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ) Filter.atTop (nhds 1)",
+      "statement_sha256": "92c8b567d5d44fccaa59f840360b3d37e346f6ab9a94d65632c87d33df04a911"
+    },
+    {
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.part_d_risk_dichotomy",
+      "statement": "∀ {d : ℕ}, 1 ≤ d → ∀ (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → ∀ (c : (Fin d → ℤ) →₀ ℂ), RandomNodeTrigonometricInterpolationHasSecond.IsRealTrigPoly c → ∀ (σ : ℝ), 0 < σ → (∀ (R : ℝ), 0 < R → ↑c.support ⊆ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R → ∀ (n : ℕ) (x : Fin n → Fin d → UnitAddCircle), (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x).det ≠ 0 → (∀ (y : Fin n → ℂ), (∀ (j : Fin n), RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant Ω R x y (x j) = y j) ∧ ∀ (b : (Fin d → ℤ) → ℂ), (∀ k ∉ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R, b k = 0) → (∀ (j : Fin n), ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R), b k * ∏ a : Fin d, (fourier (k a)) (x j a) = y j) → ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R), ‖RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff Ω R x y k‖ ^ 2 ≤ ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R), ‖b k‖ ^ 2) ∧ (∀ (Ξ : Type) [inst : MeasurableSpace Ξ] (μΞ : MeasureTheory.Measure Ξ) (ξ : Fin n → Ξ → ℝ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise μΞ ξ → RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω R c σ μΞ ξ x = RandomNodeTrigonometricInterpolationHasSecond.interpBias Ω R c x + σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω R x) ∧ 0 ≤ RandomNodeTrigonometricInterpolationHasSecond.interpBias Ω R c x ∧ RandomNodeTrigonometricInterpolationHasSecond.interpBias Ω R c x ≤ ∫ (t : Fin d → UnitAddCircle), (RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c t).re ^ 2) ∧ (d = 1 ∨ d = 2 → ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → ∀ (Ξ : ℕ → Type) [inst : (m : ℕ) → MeasurableSpace (Ξ m)] (μΞ : (m : ℕ) → MeasureTheory.Measure (Ξ m)) (ξ : (m : ℕ) → Fin (n m) → Ξ m → ℝ), (∀ (m : ℕ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise (μΞ m) (ξ m)) → RandomNodeTrigonometricInterpolationHasSecond.ProbTendstoAtTop n fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x) ∧ (3 ≤ d → Filter.Tendsto (fun (γ : ℝ) => σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ) (nhdsWithin 1 (Set.Ioi 1)) Filter.atTop ∧ ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → ∀ (Ξ : ℕ → Type) [inst : (m : ℕ) → MeasurableSpace (Ξ m)] (μΞ : (m : ℕ) → MeasureTheory.Measure (Ξ m)) (ξ : (m : ℕ) → Fin (n m) → Ξ m → ℝ), (∀ (m : ℕ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise (μΞ m) (ξ m)) → ∀ η > 0, Filter.Tendsto (fun (m : ℕ) => MeasureTheory.volume {x : Fin (n m) → Fin d → UnitAddCircle | σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ - η ≤ RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x ∧ RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x ≤ (∫ (t : Fin d → UnitAddCircle), (RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c t).re ^ 2) + σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ + η}) Filter.atTop (nhds 1)) ∧ ((∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → ∀ (Ξ : ℕ → Type) [inst : (m : ℕ) → MeasurableSpace (Ξ m)] (μΞ : (m : ℕ) → MeasureTheory.Measure (Ξ m)) (ξ : (m : ℕ) → Fin (n m) → Ξ m → ℝ), (∀ (m : ℕ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise (μΞ m) (ξ m)) → RandomNodeTrigonometricInterpolationHasSecond.ProbBounded n fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x) ↔ 3 ≤ d)",
+      "statement_sha256": "088bdcf8ab6ee6154fcda8263289bb59aa34a143cec1f9a0a8428a08d2bb4b75",
+      "statement_typed": "∀ {d : ℕ}, 1 ≤ d → ∀ (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → ∀ (c : (Fin d → ℤ) →₀ ℂ), RandomNodeTrigonometricInterpolationHasSecond.IsRealTrigPoly c → ∀ (σ : ℝ), 0 < σ → (∀ (R : ℝ), 0 < R → (↑c.support : Set (Fin d → ℤ)) ⊆ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R → ∀ (n : ℕ) (x : Fin n → Fin d → UnitAddCircle), (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x).det ≠ 0 → (∀ (y : Fin n → ℂ), (∀ (j : Fin n), RandomNodeTrigonometricInterpolationHasSecond.minNormInterpolant Ω R x y (x j) = y j) ∧ ∀ (b : (Fin d → ℤ) → ℂ), (∀ k ∉ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R, b k = 0) → (∀ (j : Fin n), ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R), b k * ∏ a : Fin d, (fourier (k a) : AddCircle 1 → ℂ) (x j a) = y j) → ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R), ‖RandomNodeTrigonometricInterpolationHasSecond.minNormCoeff Ω R x y k‖ ^ 2 ≤ ∑ᶠ (k : Fin d → ℤ) (_ : k ∈ RandomNodeTrigonometricInterpolationHasSecond.freq Ω R), ‖b k‖ ^ 2) ∧ (∀ (Ξ : Type) [inst : MeasurableSpace Ξ] (μΞ : MeasureTheory.Measure Ξ) (ξ : Fin n → Ξ → ℝ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise μΞ ξ → RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω R c σ μΞ ξ x = RandomNodeTrigonometricInterpolationHasSecond.interpBias Ω R c x + σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω R x) ∧ 0 ≤ RandomNodeTrigonometricInterpolationHasSecond.interpBias Ω R c x ∧ RandomNodeTrigonometricInterpolationHasSecond.interpBias Ω R c x ≤ ∫ (t : Fin d → UnitAddCircle), (RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c t).re ^ 2) ∧ (d = 1 ∨ d = 2 → ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → ∀ (Ξ : ℕ → Type) [inst : (m : ℕ) → MeasurableSpace (Ξ m)] (μΞ : (m : ℕ) → MeasureTheory.Measure (Ξ m)) (ξ : (m : ℕ) → Fin (n m) → Ξ m → ℝ), (∀ (m : ℕ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise (μΞ m) (ξ m)) → RandomNodeTrigonometricInterpolationHasSecond.ProbTendstoAtTop n fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x) ∧ (3 ≤ d → Filter.Tendsto (fun (γ : ℝ) => σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ) (nhdsWithin 1 (Set.Ioi 1)) Filter.atTop ∧ ∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → ∀ (Ξ : ℕ → Type) [inst : (m : ℕ) → MeasurableSpace (Ξ m)] (μΞ : (m : ℕ) → MeasureTheory.Measure (Ξ m)) (ξ : (m : ℕ) → Fin (n m) → Ξ m → ℝ), (∀ (m : ℕ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise (μΞ m) (ξ m)) → ∀ η > 0, Filter.Tendsto (fun (m : ℕ) => (MeasureTheory.volume : Set (Fin (n m) → Fin d → UnitAddCircle) → ENNReal) {x : Fin (n m) → Fin d → UnitAddCircle | σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ - η ≤ RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x ∧ RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x ≤ (∫ (t : Fin d → UnitAddCircle), (RandomNodeTrigonometricInterpolationHasSecond.trigPolyEval c t).re ^ 2) + σ ^ 2 * RandomNodeTrigonometricInterpolationHasSecond.d3LimitV Ω γ + η}) Filter.atTop (nhds 1)) ∧ ((∀ γ > 1, ∀ (R : ℕ → ℝ) (n : ℕ → ℕ), RandomNodeTrigonometricInterpolationHasSecond.Regime Ω γ R n → ∀ (Ξ : ℕ → Type) [inst : (m : ℕ) → MeasurableSpace (Ξ m)] (μΞ : (m : ℕ) → MeasureTheory.Measure (Ξ m)) (ξ : (m : ℕ) → Fin (n m) → Ξ m → ℝ), (∀ (m : ℕ), RandomNodeTrigonometricInterpolationHasSecond.IsUnitNoise (μΞ m) (ξ m)) → RandomNodeTrigonometricInterpolationHasSecond.ProbBounded n fun (m : ℕ) (x : Fin (n m) → Fin d → UnitAddCircle) => RandomNodeTrigonometricInterpolationHasSecond.condRisk Ω (R m) c σ (μΞ m) (ξ m) x) ↔ 3 ≤ d)"
+    },
+    {
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.part_e_nonsingular_and_infinite_mean",
+      "statement": "∀ {d : ℕ}, 1 ≤ d → ∀ (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (∀ (R : ℝ), 0 < R → ∀ (n : ℕ), 1 ≤ n → n ≤ (RandomNodeTrigonometricInterpolationHasSecond.freq Ω R).ncard → MeasureTheory.volume {x : Fin n → Fin d → UnitAddCircle | (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x).det = 0} = 0) ∧ (d = 1 ∨ d = 2 → ∀ (R : ℝ), 0 < R → ∀ (n : ℕ), 2 ≤ n → n ≤ (RandomNodeTrigonometricInterpolationHasSecond.freq Ω R).ncard → ∫⁻ (x : Fin n → Fin d → UnitAddCircle), ENNReal.ofReal (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω R x) = ⊤ ∧ ∫⁻ (x : Fin n → Fin d → UnitAddCircle), RandomNodeTrigonometricInterpolationHasSecond.noiseVTop Ω R x = ⊤)",
+      "statement_sha256": "608890197686ebbe8d58bc8dc32065d56d0a53badae7e5c0e1e174ab6e49bce6",
+      "statement_typed": "∀ {d : ℕ}, 1 ≤ d → ∀ (Ω : Set (Fin d → ℝ)), IsCompact Ω → Convex ℝ Ω → (interior Ω).Nonempty → (∀ w ∈ Ω, -w ∈ Ω) → (∀ (R : ℝ), 0 < R → ∀ (n : ℕ), 1 ≤ n → n ≤ (RandomNodeTrigonometricInterpolationHasSecond.freq Ω R).ncard → (MeasureTheory.volume : Set (Fin n → Fin d → UnitAddCircle) → ENNReal) {x : Fin n → Fin d → UnitAddCircle | (RandomNodeTrigonometricInterpolationHasSecond.gram Ω R x).det = 0} = 0) ∧ (d = 1 ∨ d = 2 → ∀ (R : ℝ), 0 < R → ∀ (n : ℕ), 2 ≤ n → n ≤ (RandomNodeTrigonometricInterpolationHasSecond.freq Ω R).ncard → ∫⁻ (x : Fin n → Fin d → UnitAddCircle), ENNReal.ofReal (RandomNodeTrigonometricInterpolationHasSecond.noiseV Ω R x) = ⊤ ∧ ∫⁻ (x : Fin n → Fin d → UnitAddCircle), RandomNodeTrigonometricInterpolationHasSecond.noiseVTop Ω R x = ⊤)"
+    },
+    {
+      "name": "RandomNodeTrigonometricInterpolationHasSecond.pppMeasure_is_homogeneous_ppp",
+      "statement": "∀ {d : ℕ}, 1 ≤ d → ∀ (ρ : NNReal) {k : ℕ} (A : Fin k → Set (Fin d → ℝ)), (∀ (i : Fin k), MeasurableSet (A i)) → (∀ (i : Fin k), MeasureTheory.volume (A i) ≠ ⊤) → (Pairwise fun (i j : Fin k) => Disjoint (A i) (A j)) → (∀ (i : Fin k), ProbabilityTheory.HasLaw (fun (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d) => (RandomNodeTrigonometricInterpolationHasSecond.pppPoints ω ∩ A i).ncard) (ProbabilityTheory.poissonMeasure (ρ * (MeasureTheory.volume (A i)).toNNReal)) (RandomNodeTrigonometricInterpolationHasSecond.pppMeasure d ρ)) ∧ ProbabilityTheory.iIndepFun (fun (i : Fin k) (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d) => (RandomNodeTrigonometricInterpolationHasSecond.pppPoints ω ∩ A i).ncard) (RandomNodeTrigonometricInterpolationHasSecond.pppMeasure d ρ)",
+      "statement_sha256": "5c83774172697f295a3013da717fb04f1b14bf2d6a370d8818b04bccb572a091",
+      "statement_typed": "∀ {d : ℕ}, 1 ≤ d → ∀ (ρ : NNReal) {k : ℕ} (A : Fin k → Set (Fin d → ℝ)), (∀ (i : Fin k), MeasurableSet (A i)) → (∀ (i : Fin k), (MeasureTheory.volume : Set (Fin d → ℝ) → ENNReal) (A i) ≠ ⊤) → (Pairwise fun (i j : Fin k) => Disjoint (A i) (A j)) → (∀ (i : Fin k), ProbabilityTheory.HasLaw (fun (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d) => (RandomNodeTrigonometricInterpolationHasSecond.pppPoints ω ∩ A i).ncard) (ProbabilityTheory.poissonMeasure (ρ * ((MeasureTheory.volume : Set (Fin d → ℝ) → ENNReal) (A i)).toNNReal)) (RandomNodeTrigonometricInterpolationHasSecond.pppMeasure d ρ)) ∧ ProbabilityTheory.iIndepFun (fun (i : Fin k) (ω : RandomNodeTrigonometricInterpolationHasSecond.PPPSpace d) => (RandomNodeTrigonometricInterpolationHasSecond.pppPoints ω ∩ A i).ncard) (RandomNodeTrigonometricInterpolationHasSecond.pppMeasure d ρ)"
+    }
+  ]
+}
