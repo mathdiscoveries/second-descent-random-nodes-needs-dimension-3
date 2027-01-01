@@ -1,0 +1,259 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "value_at_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "limit_near_one",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "limit_at_infinity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "above_bound_a",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "above_bound_b",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "draws_one": {
+      "auxiliary": false,
+      "key": "draws_one",
+      "note": "Draws of the nodes",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    },
+    "draws_three_a": {
+      "auxiliary": false,
+      "key": "draws_three_a",
+      "note": "Draws of the nodes",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    },
+    "draws_three_b": {
+      "auxiliary": false,
+      "key": "draws_three_b",
+      "note": "Draws of the nodes",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "high_one": {
+      "auxiliary": false,
+      "key": "high_one",
+      "note": "Quartile of V, dimension one",
+      "ratio": null,
+      "raw": "1167",
+      "tex": "1167",
+      "word": null
+    },
+    "high_three_a": {
+      "auxiliary": false,
+      "key": "high_three_a",
+      "note": "Upper quartile of V, dimension three",
+      "ratio": null,
+      "raw": "0.44",
+      "tex": "0.44",
+      "word": null
+    },
+    "high_three_b": {
+      "auxiliary": false,
+      "key": "high_three_b",
+      "note": "Upper quartile of V, dimension three",
+      "ratio": null,
+      "raw": "0.52",
+      "tex": "0.52",
+      "word": null
+    },
+    "low_one": {
+      "auxiliary": false,
+      "key": "low_one",
+      "note": "Quartile of V, dimension one",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": null
+    },
+    "low_three_a": {
+      "auxiliary": false,
+      "key": "low_three_a",
+      "note": "Lower quartile of V, dimension three",
+      "ratio": null,
+      "raw": "0.33",
+      "tex": "0.33",
+      "word": null
+    },
+    "low_three_b": {
+      "auxiliary": false,
+      "key": "low_three_b",
+      "note": "Lower quartile of V, dimension three",
+      "ratio": null,
+      "raw": "0.41",
+      "tex": "0.41",
+      "word": null
+    },
+    "med_one": {
+      "auxiliary": false,
+      "key": "med_one",
+      "note": "Quartile of V, dimension one",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": null
+    },
+    "med_three_a": {
+      "auxiliary": false,
+      "key": "med_three_a",
+      "note": "Median of V, dimension three",
+      "ratio": null,
+      "raw": "0.38",
+      "tex": "0.38",
+      "word": null
+    },
+    "med_three_b": {
+      "auxiliary": false,
+      "key": "med_three_b",
+      "note": "Median of V, dimension three",
+      "ratio": null,
+      "raw": "0.46",
+      "tex": "0.46",
+      "word": null
+    },
+    "med_two_a": {
+      "auxiliary": false,
+      "key": "med_two_a",
+      "note": "Median of V, dimension two",
+      "ratio": null,
+      "raw": "0.64",
+      "tex": "0.64",
+      "word": null
+    },
+    "med_two_b": {
+      "auxiliary": false,
+      "key": "med_two_b",
+      "note": "Median of V, dimension two",
+      "ratio": null,
+      "raw": "0.96",
+      "tex": "0.96",
+      "word": null
+    },
+    "n_one": {
+      "auxiliary": false,
+      "key": "n_one",
+      "note": "Nodes, dimension one",
+      "ratio": null,
+      "raw": "320",
+      "tex": "320",
+      "word": "three hundred twenty"
+    },
+    "n_three_a": {
+      "auxiliary": false,
+      "key": "n_three_a",
+      "note": "Nodes, dimension three",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "n_three_b": {
+      "auxiliary": false,
+      "key": "n_three_b",
+      "note": "Nodes, dimension three",
+      "ratio": null,
+      "raw": "332",
+      "tex": "332",
+      "word": "three hundred thirty-two"
+    },
+    "n_two_a": {
+      "auxiliary": false,
+      "key": "n_two_a",
+      "note": "Nodes, dimension two",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "n_two_b": {
+      "auxiliary": false,
+      "key": "n_two_b",
+      "note": "Nodes, dimension two",
+      "ratio": null,
+      "raw": "506",
+      "tex": "506",
+      "word": "five hundred six"
+    },
+    "ratio_one": {
+      "auxiliary": false,
+      "key": "ratio_one",
+      "note": "log of the median of V over log n, dimension one",
+      "ratio": null,
+      "raw": "0.77",
+      "tex": "0.77",
+      "word": null
+    },
+    "tau_a": {
+      "auxiliary": false,
+      "key": "tau_a",
+      "note": "Exponent at ratio 1.5",
+      "ratio": null,
+      "raw": "5.755",
+      "tex": "5.755",
+      "word": null
+    },
+    "tau_b": {
+      "auxiliary": false,
+      "key": "tau_b",
+      "note": "Exponent at ratio 2",
+      "ratio": null,
+      "raw": "3.406",
+      "tex": "3.406",
+      "word": null
+    },
+    "tau_c": {
+      "auxiliary": false,
+      "key": "tau_c",
+      "note": "Exponent at ratio 3",
+      "ratio": null,
+      "raw": "2.221",
+      "tex": "2.221",
+      "word": null
+    },
+    "tau_d": {
+      "auxiliary": false,
+      "key": "tau_d",
+      "note": "Exponent at ratio 4",
+      "ratio": null,
+      "raw": "1.821",
+      "tex": "1.821",
+      "word": null
+    },
+    "tau_e": {
+      "auxiliary": false,
+      "key": "tau_e",
+      "note": "Exponent at ratio 10",
+      "ratio": null,
+      "raw": "1.279",
+      "tex": "1.279",
+      "word": null
+    }
+  }
+}
